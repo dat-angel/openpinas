@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "weekEnding": "2026-12-05",
+  "weekLabel": "November 29 – December 5, 2026",
+  "title": "OpenPinas: Weekly News Review",
+  "lastUpdated": "December 6, 2026",
+  "stats": [
+    {
+      "number": "7",
+      "label": "Stories"
+    }
+  ],
+  "eventSections": [
+    {
+      "title": "Political",
+      "articles": [
+        {
+          "timeDatetime": "2026-12-04",
+          "timeDisplay": "December 4, 2026",
+          "category": "Political",
+          "categoryClass": "political",
+          "borderColor": "#3a0ca3",
+          "headline": "Sara Duterte takes the stand at impeachment trial; verdict tentatively December 17",
+          "descriptionHtml": "<p>After last week’s budget pause and witness subpoenas, Vice President Sara Duterte testified December 4 on unexplained-wealth charges, disclosing two dollar accounts and denying joint accounts with her father while distancing herself from her husband’s finances. The Senate court tentatively set closing arguments December 16 and a verdict vote December 17; the Supreme Court gave Congress until December 7 to comment on her petition challenging a lowered conviction threshold.</p>",
+          "sourceLinks": [
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/sara-duterte-discloses-2-dollar-accounts-impeachment-trial/"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/topstories/nation/1011740/sara-duterte-impeachment-trial-day-49-vp-takes-the-witness-stand/story/"
+            },
+            {
+              "label": "Philippine Star",
+              "href": "https://www.philstar.com/headlines/2026/12/05/2574799/sara-duterte-impeachment-verdict-tentatively-set-dec-17"
+            },
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/sc-orders-senate-house-comment-sara-duterte-petition-lower-conviction-threshold/"
+            }
+          ],
+          "diasporaImpact": "A mid-December verdict and any Supreme Court ruling on vote thresholds could reshape national leadership before the holidays.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-04&search=Sara%20Duterte%20takes%20the%20stand%20at%20impeachment%20trial%3B%20verdict%20tentatively%20December%2017",
+          "dynastyLinks": [
+            {
+              "label": "Duterte Dynasty",
+              "href": "/dynasties-network-visualization.html#dynasty-DUTERTE_FAMILY"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "articles": [
+        {
+          "timeDatetime": "2026-11-30",
+          "timeDisplay": "November 30, 2026",
+          "category": "Legal",
+          "categoryClass": "legal",
+          "borderColor": "#1e3a5f",
+          "headline": "Rodrigo Duterte ICC trial opens; he pleads not guilty as Ressa and Alston testify",
+          "descriptionHtml": "<p>One week after the Supreme Court closed domestic arrest challenges, Rodrigo Duterte pleaded not guilty November 30 as Trial Chamber III opened his crimes-against-humanity trial at The Hague. Maria Ressa testified December 1–3 on his on-camera admissions of killing, and former UN rapporteur Philip Alston told the court December 4 how Davao Death Squad findings pointed to a climate of fear; hearings resume December 7 before a mid-December recess.</p>",
+          "sourceLinks": [
+            {
+              "label": "International Criminal Court",
+              "href": "https://www.icc-cpi.int/news/duterte-trial-opens-international-criminal-court"
+            },
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/rodrigo-duterte-pleads-not-guilty-crimes-against-humanity-case-icc/"
+            },
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/maria-ressa-witness-rodrigo-duterte-icc-trial/"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/topstories/nation/1011724/rodrigo-duterte-icc-trial-day-5-ends-after-ex-un-rapporteur-s-testimony/story/"
+            }
+          ],
+          "diasporaImpact": "The first live witnesses tie Manila’s drug-war debate to evidence presented abroad that families of victims cannot access in Philippine courts.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-11-30&search=Rodrigo%20Duterte%20ICC%20trial%20opens%3B%20he%20pleads%20not%20guilty%20as%20Ressa%20and%20Alston%20testify",
+          "dynastyLinks": [
+            {
+              "label": "Duterte Dynasty",
+              "href": "/dynasties-network-visualization.html#dynasty-DUTERTE_FAMILY"
+            }
+          ]
+        },
+        {
+          "timeDatetime": "2026-12-04",
+          "timeDisplay": "December 4, 2026",
+          "category": "Legal",
+          "categoryClass": "legal",
+          "borderColor": "#1e3a5f",
+          "headline": "Romualdez bail hearing: forex witness says aide delivered about ₱18 billion in suitcases",
+          "descriptionHtml": "<p>At Martin Romualdez’s Sandiganbayan bail hearing December 4, Samchan Foreign Exchange president Felicito Guevarra testified that Romualdez household aide Jocelyn Sereño brought cash in hundreds of suitcases from 2023 to 2025, estimating about ₱18 billion converted into checks for various firms. Guevarra, a former co-accused turned witness, said Sereño presented herself as Romualdez staff though he never met the ex-speaker.</p>",
+          "sourceLinks": [
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/topstories/nation/1011718/p18-billion-delivered-by-romualdez-aide-converted-into-checks-witness/story/"
+            },
+            {
+              "label": "ABS-CBN News",
+              "href": "https://www.abs-cbn.com/news/nation/2026/12/4/forex-dealer-testifies-he-converted-p18b-from-romualdez-aide-into-checks-1518"
+            },
+            {
+              "label": "Philippine Star",
+              "href": "https://www.philstar.com/headlines/2026/12/05/2574674/forex-exec-martin-aide-delivered-p18-billion-360-suitcases"
+            }
+          ],
+          "diasporaImpact": "Fresh flood-control testimony against a former House speaker tests whether elite corruption cases keep moving after headline resignations.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-04&search=Romualdez%20bail%20hearing%3A%20forex%20witness%20says%20aide%20delivered%20about%20%E2%82%B118%20billion%20in%20suitcases",
+          "dynastyLinks": [
+            {
+              "label": "Marcos-Romualdez Dynasty",
+              "href": "/dynasties-network-visualization.html#dynasty-MARCOS_ROMUALDEZ"
+            },
+            {
+              "label": "Romualdez Dynasty",
+              "href": "/dynasties-network-visualization.html#dynasty-ROMUALDEZ_FAMILY"
+            }
+          ]
+        },
+        {
+          "timeDatetime": "2026-12-04",
+          "timeDisplay": "December 4, 2026",
+          "category": "Legal",
+          "categoryClass": "legal",
+          "borderColor": "#1e3a5f",
+          "headline": "Ombudsman files ₱35.8 billion plunder case against Legarda, Leviste, and Cusi",
+          "descriptionHtml": "<p>The Ombudsman filed December 4 plunder and graft charges against Senator Loren Legarda, her son Rep. Leandro Leviste, and former energy secretary Alfonso Cusi over 28 solar service contracts, 25 of which it calls failed. Remulla had announced the case December 3, citing AMLC records and ₱35.8 billion gathered through the Leviste group; the camp denied notice and called the filing political persecution.</p>",
+          "sourceLinks": [
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/business/ombudsman-file-plunder-case-vs-loren-legarda-leandro-leviste-alfonso-cusi/"
+            },
+            {
+              "label": "Philippine Star",
+              "href": "https://www.philstar.com/headlines/2026/12/05/2574671/legarda-leviste-charged-plunder-graft"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/topstories/nation/1011678/plunder-graft-charges-filed-vs-loren-legarda-leandro-leviste-alfonso-cusi/story/"
+            },
+            {
+              "label": "ABS-CBN News",
+              "href": "https://www.abs-cbn.com/news/nation/2026/12/4/ombudsman-files-plunder-graft-cases-vs-loren-legarda-leandro-leviste-1530"
+            }
+          ],
+          "diasporaImpact": "Another major graft case involving a senator-judge away abroad could affect both power bills at home and the impeachment court’s lineup.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-04&search=Ombudsman%20files%20%E2%82%B135.8%20billion%20plunder%20case%20against%20Legarda%2C%20Leviste%2C%20and%20Cusi"
+        }
+      ]
+    },
+    {
+      "title": "Economic",
+      "articles": [
+        {
+          "timeDatetime": "2026-12-04",
+          "timeDisplay": "December 4, 2026",
+          "category": "Economic",
+          "categoryClass": "economic",
+          "borderColor": "#3a0ca3",
+          "headline": "November inflation eases to 7.4% as peso nears record low and Noche Buena prices climb",
+          "descriptionHtml": "<p>November inflation eased to 7.4% December 4 after October’s 7.8%, PSA said, though food and transport still ran hot. Earlier in the week the peso closed December 3 near its October record low around ₱64.14 per dollar, and DTI’s December 3 price guide flagged higher suggested prices for 154 Noche Buena staples while holding 95 items steady.</p>",
+          "sourceLinks": [
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/business/inflation-rate-philippines-november-2026/"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/money/economy/1011639/inflation-eases-to-7-4-in-november-2026/story/"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/banking-finance/2026/12/03/798657/peso-sinks-near-all-time-low-on-fed-hike-view/"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/economy/2026/12/03/798649/trade-dept-guidance-signals-higher-prices-for-154-noche-buena-items/"
+            }
+          ],
+          "diasporaImpact": "Holiday remittances buy less when the peso weakens and grocery guides already signal pricier Noche Buena baskets.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-04&search=November%20inflation%20eases%20to%207.4%25%20as%20peso%20nears%20record%20low%20and%20Noche%20Buena%20prices%20climb"
+        }
+      ]
+    },
+    {
+      "title": "OFW/Diaspora",
+      "articles": [
+        {
+          "timeDatetime": "2026-12-01",
+          "timeDisplay": "December 1, 2026",
+          "category": "OFW/Diaspora",
+          "categoryClass": "ofw",
+          "borderColor": "#0b6e4f",
+          "headline": "Philippines presses Russia as 36 recruited Filipinos surface; one held as POW in Ukraine",
+          "descriptionHtml": "<p>Building on last week’s war-zone recruitment warnings, the DMW listed 36 Filipinos allegedly duped into Russia’s military December 1 while the DFA pressed Moscow for extraction. By December 4–5 reports named a Filipino prisoner of war in Ukraine and the DMW moved to pursue Dubai-based recruiter Princess Nicole Cruz, who faces outstanding Philippine warrants.</p>",
+          "sourceLinks": [
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/pinoyabroad/dispatch/1011318/dmw-lists-36-filipinos-allegedly-recruited-into-russian-military/story/"
+            },
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/dfa-presses-russia-extraction-filipinos-recruited-military/"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/pinoyabroad/dispatch/1011729/filipino-recruited-into-russian-army-becomes-pow-in-ukraine/story/"
+            },
+            {
+              "label": "Philippine Star",
+              "href": "https://www.philstar.com/nation/2026/12/05/2574647/dmw-seeks-return-recruiter-over-russian-military-work"
+            }
+          ],
+          "diasporaImpact": "Families sending workers abroad should treat high-paying “military support” offers as potential trafficking into an active war.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-01&search=Philippines%20presses%20Russia%20as%2036%20recruited%20Filipinos%20surface%3B%20one%20held%20as%20POW%20in%20Ukraine"
+        }
+      ]
+    },
+    {
+      "title": "Natural Disasters",
+      "articles": [
+        {
+          "timeDatetime": "2026-12-03",
+          "timeDisplay": "December 3, 2026",
+          "category": "Natural Disasters",
+          "categoryClass": "disaster",
+          "borderColor": "#d00000",
+          "headline": "Supersized El Niño seen lasting into 2027; DA warns of up to ₱25.9 billion crop losses",
+          "descriptionHtml": "<p>After PAGASA widened drought projections last week, the WMO said December 3 the strongest El Niño on record will likely persist into 2027. The DA told Congress the same day that rice and corn could lose up to ₱25.9 billion in a worst case, including nearly one million metric tons of rice, even as it said national stocks remain available.</p>",
+          "sourceLinks": [
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/environment/wmo-supersized-el-nino-persist-2027/"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/world/2026/12/03/798513/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo-says/"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/money/economy/1011607/rice-corn-losses-may-reach-p25-9-b-if-el-ni-o-worsens-da/story/"
+            }
+          ],
+          "diasporaImpact": "Longer drought raises the odds that relatives at home face higher rice prices and farm income shocks well into next year.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-03&search=Supersized%20El%20Ni%C3%B1o%20seen%20lasting%20into%202027%3B%20DA%20warns%20of%20up%20to%20%E2%82%B125.9%20billion%20crop%20losses"
+        }
+      ]
+    }
+  ],
+  "prevWeekEnding": "2026-11-28"
+}
