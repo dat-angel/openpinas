@@ -1,9 +1,9 @@
 {
-  "generated_date": "2026-11-15",
+  "generated_date": "2026-12-06",
   "generated_date_note": "Latest last_updated/lastUpdated date among scanned JSON files. Not a build timestamp.",
   "counting_rule": "Every external http(s) URL occurrence is counted. A URL repeated across files or within a file counts each time. Relative paths and OpenPinas/GitHub self-links are excluded.",
-  "total_links": 2260,
-  "outlet_count": 169,
+  "total_links": 2399,
+  "outlet_count": 170,
   "files_scanned": [
     "philippines-2026-timeline.json",
     "philippines-2025-timeline.json",
@@ -62,52 +62,55 @@
     "weekly-reviews/data/2026-10-24.json",
     "weekly-reviews/data/2026-10-31.json",
     "weekly-reviews/data/2026-11-07.json",
-    "weekly-reviews/data/2026-11-14.json"
+    "weekly-reviews/data/2026-11-14.json",
+    "weekly-reviews/data/2026-11-21.json",
+    "weekly-reviews/data/2026-11-28.json",
+    "weekly-reviews/data/2026-12-05.json"
   ],
   "chart": [
     {
       "name": "GMA",
-      "count": 395
+      "count": 436
     },
     {
       "name": "Philstar",
-      "count": 314
+      "count": 326
     },
     {
       "name": "Rappler",
-      "count": 272
+      "count": 302
     },
     {
       "name": "Inquirer",
-      "count": 180
+      "count": 182
     },
     {
       "name": "Wikipedia",
       "count": 153
     },
     {
-      "name": "PNA",
-      "count": 104
+      "name": "ABS-CBN",
+      "count": 114
     },
     {
-      "name": "ABS-CBN",
-      "count": 92
+      "name": "PNA",
+      "count": 110
     },
     {
       "name": "Manila Bulletin",
       "count": 71
     },
     {
-      "name": "Tribune",
-      "count": 44
-    },
-    {
       "name": "AP",
-      "count": 43
+      "count": 45
     },
     {
       "name": "BusinessWorld",
-      "count": 38
+      "count": 44
+    },
+    {
+      "name": "Tribune",
+      "count": 44
     },
     {
       "name": "Manila Times",
@@ -127,53 +130,53 @@
     },
     {
       "name": "Other",
-      "count": 443
+      "count": 461
     }
   ],
   "outlets": [
     {
       "name": "GMA",
-      "count": 395
+      "count": 436
     },
     {
       "name": "Philstar",
-      "count": 314
+      "count": 326
     },
     {
       "name": "Rappler",
-      "count": 272
+      "count": 302
     },
     {
       "name": "Inquirer",
-      "count": 180
+      "count": 182
     },
     {
       "name": "Wikipedia",
       "count": 153
     },
     {
-      "name": "PNA",
-      "count": 104
+      "name": "ABS-CBN",
+      "count": 114
     },
     {
-      "name": "ABS-CBN",
-      "count": 92
+      "name": "PNA",
+      "count": 110
     },
     {
       "name": "Manila Bulletin",
       "count": 71
     },
     {
-      "name": "Tribune",
-      "count": 44
-    },
-    {
       "name": "AP",
-      "count": 43
+      "count": 45
     },
     {
       "name": "BusinessWorld",
-      "count": 38
+      "count": 44
+    },
+    {
+      "name": "Tribune",
+      "count": 44
     },
     {
       "name": "Manila Times",
@@ -193,15 +196,19 @@
     },
     {
       "name": "icc-cpi.int",
-      "count": 19
+      "count": 23
     },
     {
       "name": "PCO",
-      "count": 18
+      "count": 22
     },
     {
       "name": "Bloomberg",
       "count": 17
+    },
+    {
+      "name": "dost.gov.ph",
+      "count": 15
     },
     {
       "name": "thediplomat.com",
@@ -222,10 +229,6 @@
     {
       "name": "sunstar.com.ph",
       "count": 10
-    },
-    {
-      "name": "dost.gov.ph",
-      "count": 9
     },
     {
       "name": "House of Representatives",
@@ -260,6 +263,10 @@
       "count": 8
     },
     {
+      "name": "dole.gov.ph",
+      "count": 7
+    },
+    {
       "name": "gulfnews.com",
       "count": 7
     },
@@ -277,10 +284,6 @@
     },
     {
       "name": "ahacentre.org",
-      "count": 5
-    },
-    {
-      "name": "dole.gov.ph",
       "count": 5
     },
     {
@@ -437,6 +440,10 @@
     },
     {
       "name": "hongkongfp.com",
+      "count": 2
+    },
+    {
+      "name": "investing.com",
       "count": 2
     },
     {
