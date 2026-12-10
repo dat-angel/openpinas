@@ -26,6 +26,13 @@ const DESK_LINKS = [
     description:
       "Scan weekly briefs that connect headline events with shifting political influence.",
   },
+  {
+    href: "/php-usd-tracker-2026.html",
+    title: "PHP / USD Tracker (2026)",
+    kicker: "Cost of living in numbers",
+    description:
+      "Daily BSP reference rate from January through the latest posting, with plain-language notes for remittances and import prices.",
+  },
 ];
 
 const STATS = [

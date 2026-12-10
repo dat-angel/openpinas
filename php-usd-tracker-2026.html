@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script defer src="/_vercel/insights/script.js"></script>
+    <title>PHP / USD Tracker 2026 — OpenPinas</title>
+    <meta
+      name="description"
+      content="Daily Bangko Sentral ng Pilipinas reference rate: Philippine peso per US dollar from the start of 2026 through the latest posting, with plain-language context for remittances and prices."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #1a1a1a;
+        --muted: #5e5e5e;
+        --paper: #f7f2ea;
+        --accent: #124559;
+        --accent-2: #c44900;
+        --card: #ffffff;
+        --shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+        --line: #d7c7b4;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Source Sans Pro", "Segoe UI", sans-serif;
+        color: var(--ink);
+        background: radial-gradient(1200px 600px at 10% 0%, #f1e7d7 0%, transparent 55%),
+          radial-gradient(1000px 600px at 90% 10%, #e0efe9 0%, transparent 55%), var(--paper);
+      }
+
+      header {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 40px 24px 16px;
+        text-align: center;
+      }
+
+      h1 {
+        font-family: "Source Serif Pro", Georgia, serif;
+        font-size: clamp(30px, 5vw, 44px);
+        margin: 0 0 12px;
+      }
+
+      header p {
+        margin: 0 auto;
+        max-width: 760px;
+        color: var(--muted);
+        font-size: 16px;
+      }
+
+      main {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 24px 60px;
+      }
+
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+        gap: 12px;
+        margin: 24px 0;
+      }
+
+      .stat-card {
+        background: var(--card);
+        border-radius: 12px;
+        padding: 16px;
+        box-shadow: var(--shadow);
+        border: 1px solid rgba(18, 69, 89, 0.08);
+        text-align: center;
+      }
+
+      .stat-card .value {
+        font-size: 22px;
+        font-weight: 700;
+        color: var(--accent);
+        margin: 0;
+      }
+
+      .stat-card .label {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.4px;
+        color: var(--muted);
+        margin: 6px 0 0;
+      }
+
+      .stat-card .sub {
+        font-size: 12px;
+        color: var(--muted);
+        margin-top: 4px;
+      }
+
+      .card {
+        background: var(--card);
+        border-radius: 16px;
+        padding: 20px;
+        box-shadow: var(--shadow);
+        border: 1px solid rgba(18, 69, 89, 0.1);
+        margin-bottom: 20px;
+      }
+
+      .card h2 {
+        font-family: "Source Serif Pro", Georgia, serif;
+        font-size: 20px;
+        margin: 0 0 12px;
+        color: var(--accent);
+      }
+
+      .chart-wrap {
+        position: relative;
+        height: min(420px, 55vh);
+      }
+
+      svg {
+        width: 100%;
+        height: 100%;
+      }
+
+      .explain {
+        font-size: 15px;
+        line-height: 1.65;
+        color: var(--ink);
+      }
+
+      .explain strong {
+        color: var(--accent);
+      }
+
+      .meta {
+        font-size: 13px;
+        color: var(--muted);
+        margin-top: 12px;
+      }
+
+      .meta a {
+        color: var(--accent);
+      }
+
+      .annotations {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .annotations li {
+        padding: 12px 0;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+        font-size: 14px;
+      }
+
+      .annotations li:last-child {
+        border-bottom: none;
+      }
+
+      .annotations .date {
+        font-weight: 600;
+        color: var(--accent-2);
+      }
+
+      .annotations a {
+        color: var(--accent);
+      }
+
+      .gaps {
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      footer.page-foot {
+        text-align: center;
+        padding: 24px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      @media (max-width: 720px) {
+        .chart-wrap {
+          height: 280px;
+        }
+      }
+    </style>
+    <link rel="stylesheet" href="/openpinas-theme.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Philippine Peso vs US Dollar (2026)</h1>
+      <p>
+        Daily BSP reference rate — how many pesos buy one US dollar. Higher numbers mean a <em>weaker</em> peso (more PHP per USD).
+      </p>
+    </header>
+
+    <main>
+      <div class="stats-grid" id="headline-stats" aria-live="polite">
+        <div class="stat-card"><p class="value">—</p><p class="label">Loading</p></div>
+      </div>
+
+      <section class="card">
+        <h2>Daily rate (BSP reference)</h2>
+        <div class="chart-wrap" role="img" aria-label="Line chart of PHP per USD in 2026">
+          <svg id="fx-chart" viewBox="0 0 900 420" preserveAspectRatio="xMidYMid meet"></svg>
+        </div>
+        <p class="meta" id="chart-meta"></p>
+      </section>
+
+      <section class="card explain">
+        <h2>What the number means</h2>
+        <p>
+          <strong>Weaker peso (rate goes up):</strong> Each dollar from abroad converts to more pesos — helpful for remittance recipients on paper — but imported goods (fuel, food, medicine) usually cost more in pesos, so inflation can erode those gains.
+        </p>
+        <p>
+          <strong>Stronger peso (rate goes down):</strong> Dollars buy fewer pesos, which can ease import-driven price pressure, but families receiving USD may see slightly less peso income unless senders increase the dollar amount.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Selected moves (sourced)</h2>
+        <ul class="annotations" id="annotation-list"></ul>
+      </section>
+
+      <section class="card gaps" id="gaps-card">
+        <h2 style="font-family: 'Source Serif Pro', Georgia, serif; color: var(--accent); font-size: 18px">
+          Data gaps
+        </h2>
+        <p id="gaps-text"></p>
+      </section>
+
+      <section class="card">
+        <h2>Update this dataset</h2>
+        <p class="explain" style="font-size: 14px">
+          Data file: <a href="data/php-usd-daily-2026.json">data/php-usd-daily-2026.json</a>. Refresh from BSP:
+        </p>
+        <pre style="background: #f4f0ea; padding: 12px; border-radius: 8px; overflow-x: auto; font-size: 13px">pip install openpyxl
+python3 scripts/fetch-php-usd-bsp-daily.py --through YYYY-MM-DD</pre>
+      </section>
+    </main>
+
+    <footer class="page-foot">
+      Part of <a href="/">OpenPinas</a> · <a href="weekly-reviews/">Weekly reviews</a> also track cost-of-living and FX context.
+    </footer>
+
+    <script>
+      const DATA_URL = "data/php-usd-daily-2026.json";
+
+      const formatRate = (n) =>
+        "₱" +
+        n.toLocaleString("en-PH", { minimumFractionDigits: 2, maximumFractionDigits: 3 });
+
+      const formatPct = (n) => (n >= 0 ? "+" : "") + n.toFixed(2) + "%";
+
+      const parseDate = (s) => {
+        const [y, m, d] = s.split("-").map(Number);
+        return new Date(y, m - 1, d);
+      };
+
+      const drawChart = (payload) => {
+        const obs = payload.observations;
+        const annotations = payload.annotations || [];
+        const svg = document.getElementById("fx-chart");
+        const width = 900;
+        const height = 420;
+        const margin = { top: 28, right: 24, bottom: 44, left: 52 };
+        const plotW = width - margin.left - margin.right;
+        const plotH = height - margin.top - margin.bottom;
+
+        const rates = obs.map((o) => o.rate);
+        const minR = Math.min(...rates) - 0.25;
+        const maxR = Math.max(...rates) + 0.25;
+        const t0 = parseDate(obs[0].date).getTime();
+        const t1 = parseDate(obs[obs.length - 1].date).getTime();
+
+        const x = (dateStr) =>
+          margin.left + ((parseDate(dateStr).getTime() - t0) / (t1 - t0 || 1)) * plotW;
+        const y = (rate) =>
+          margin.top + plotH - ((rate - minR) / (maxR - minR || 1)) * plotH;
+
+        const NS = "http://www.w3.org/2000/svg";
+        const el = (name, attrs) => {
+          const node = document.createElementNS(NS, name);
+          Object.entries(attrs || {}).forEach(([k, v]) => node.setAttribute(k, v));
+          return node;
+        };
+
+        while (svg.firstChild) svg.removeChild(svg.firstChild);
+
+        for (let i = 0; i <= 4; i++) {
+          const rate = minR + ((maxR - minR) * i) / 4;
+          const yy = y(rate);
+          svg.appendChild(
+            el("line", {
+              x1: margin.left,
+              y1: yy,
+              x2: width - margin.right,
+              y2: yy,
+              stroke: "rgba(0,0,0,0.06)"
+            })
+          );
+          const lbl = el("text", {
+            x: margin.left - 8,
+            y: yy + 4,
+            "text-anchor": "end",
+            "font-size": 11,
+            fill: "#5e5e5e"
+          });
+          lbl.textContent = rate.toFixed(2);
+          svg.appendChild(lbl);
+        }
+
+        const pathD = obs
+          .map((o, i) => `${i === 0 ? "M" : "L"} ${x(o.date)} ${y(o.rate)}`)
+          .join(" ");
+
+        svg.appendChild(
+          el("path", {
+            d: pathD,
+            fill: "none",
+            stroke: "#124559",
+            "stroke-width": 2.2
+          })
+        );
+
+        const months = [];
+        obs.forEach((o) => {
+          const d = parseDate(o.date);
+          if (d.getDate() <= 7) months.push(o.date);
+        });
+        const seen = new Set();
+        months.forEach((dateStr) => {
+          const d = parseDate(dateStr);
+          const key = d.getFullYear() + "-" + d.getMonth();
+          if (seen.has(key)) return;
+          seen.add(key);
+          const xx = x(dateStr);
+          svg.appendChild(
+            el("text", {
+              x: xx,
+              y: height - 12,
+              "text-anchor": "middle",
+              "font-size": 11,
+              fill: "#5e5e5e"
+            })
+          ).textContent = d.toLocaleString("en-US", { month: "short" });
+        });
+
+        const summary = payload.summary;
+        [
+          { pt: summary.year_low, color: "#2b7a6d", label: "YTD low" },
+          { pt: summary.year_high, color: "#c44900", label: "YTD high" }
+        ].forEach(({ pt, color }) => {
+          svg.appendChild(
+            el("circle", {
+              cx: x(pt.date),
+              cy: y(pt.rate),
+              r: 5,
+              fill: color,
+              stroke: "#fff",
+              "stroke-width": 1.5
+            })
+          );
+        });
+
+        annotations.forEach((ann) => {
+          const match = obs.find((o) => o.date === ann.date);
+          if (!match) return;
+          const cx = x(match.date);
+          const cy = y(match.rate);
+          svg.appendChild(
+            el("circle", {
+              cx,
+              cy,
+              r: 4,
+              fill: "#c44900",
+              opacity: 0.85
+            })
+          );
+        });
+
+        svg.appendChild(
+          el("text", {
+            x: margin.left,
+            y: 18,
+            "font-size": 12,
+            fill: "#124559"
+          })
+        ).textContent = "PHP per 1 USD (BSP reference)";
+      };
+
+      const renderHeadlines = (payload) => {
+        const s = payload.summary;
+        const cards = [
+          {
+            value: formatRate(s.first_trading_day.rate),
+            label: "First 2026 posting",
+            sub: s.first_trading_day.date
+          },
+          {
+            value: formatRate(s.latest.rate),
+            label: "Latest",
+            sub: s.latest.date
+          },
+          {
+            value: formatRate(s.year_low.rate),
+            label: "Strongest peso (YTD low)",
+            sub: s.year_low.date
+          },
+          {
+            value: formatRate(s.year_high.rate),
+            label: "Weakest peso (YTD high)",
+            sub: s.year_high.date
+          },
+          {
+            value: formatPct(s.ytd_change_percent),
+            label: "Change since first posting",
+            sub: "Higher % = weaker peso vs USD"
+          }
+        ];
+
+        const grid = document.getElementById("headline-stats");
+        grid.innerHTML = cards
+          .map(
+            (c) =>
+              `<div class="stat-card"><p class="value">${c.value}</p><p class="label">${c.label}</p><p class="sub">${c.sub}</p></div>`
+          )
+          .join("");
+
+        document.getElementById("chart-meta").innerHTML =
+          `Data as of <strong>${s.latest.date}</strong>. ` +
+          `${s.observation_count} trading-day observations from ${payload.range.start} through ${payload.range.end}. ` +
+          `Source: <a href="${payload.source.url}" target="_blank" rel="noopener">${payload.source.name}</a> — ${payload.source.series}. ` +
+          `Retrieved ${payload.source.retrieved_at}.`;
+
+        const list = document.getElementById("annotation-list");
+        list.innerHTML = (payload.annotations || [])
+          .map(
+            (a) =>
+              `<li><span class="date">${a.date}</span> — <strong>${a.headline}</strong>. ${a.detail} ` +
+              `<a href="${a.source_url}" target="_blank" rel="noopener">${a.source_label}</a></li>`
+          )
+          .join("");
+
+        const missing = s.missing_weekdays || [];
+        document.getElementById("gaps-text").textContent =
+          missing.length === 0
+            ? "No weekday gaps between the first and last observation."
+            : `${missing.length} weekdays in range have no BSP posting (usually national holidays): ${missing.join(", ")}.`;
+      };
+
+      fetch(DATA_URL)
+        .then((r) => {
+          if (!r.ok) throw new Error("fetch failed");
+          return r.json();
+        })
+        .then((payload) => {
+          drawChart(payload);
+          renderHeadlines(payload);
+        })
+        .catch(() => {
+          document.getElementById("headline-stats").innerHTML =
+            '<div class="stat-card"><p class="value">Error</p><p class="label">Could not load data</p></div>';
+          document.getElementById("fx-chart").innerHTML =
+            '<text x="50%" y="50%" text-anchor="middle" fill="#5e5e5e">Data failed to load.</text>';
+        });
+    </script>
+  </body>
+</html>

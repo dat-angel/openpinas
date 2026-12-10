@@ -16,7 +16,8 @@
     "lint": "next lint",
     "validate": "node scripts/validate-openpinas.mjs",
     "check:preview": "node scripts/check-preview.mjs",
-    "import:weekly-json": "node scripts/import-weekly-html-to-json.mjs"
+    "import:weekly-json": "node scripts/import-weekly-html-to-json.mjs",
+    "fetch:php-usd": "python3 scripts/fetch-php-usd-bsp-daily.py"
   },
   "dependencies": {
     "@vercel/analytics": "latest",

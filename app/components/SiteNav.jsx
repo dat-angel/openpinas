@@ -33,6 +33,7 @@ const linkStyle = {
 const LINKS = [
   { href: "/visualizations/index.html", label: "Visuals" },
   { href: "/weekly-reviews/index.html", label: "Reviews" },
+  { href: "/php-usd-tracker-2026.html", label: "FX 2026" },
   { href: "/dynasties-network-visualization.html", label: "Map" },
   { href: "/interactive-timeline/index.html", label: "Timeline" },
   { href: "/sources-and-related-projects.html", label: "Sources" },

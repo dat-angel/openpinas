@@ -30,6 +30,16 @@ export const VISUALIZATION_ENTRIES = [
     status: "native",
   },
   {
+    id: "php-usd-2026",
+    href: "/php-usd-tracker-2026.html",
+    title: "PHP / USD Tracker (2026)",
+    kicker: "Cost of living",
+    description:
+      "Chart the Bangko Sentral daily reference rate year to date and see what a weaker or stronger peso means for remittances and prices.",
+    group: "Core",
+    status: "wrapped",
+  },
+  {
     id: "business-connections",
     href: "/business-connections-network-visualization.html",
     title: "Business Connections",

@@ -82,6 +82,15 @@ const DATASETS = [
     gaps: "Weekly high/low aggregates. No 2026 series in this file.",
   },
   {
+    file: "data/php-usd-daily-2026.json",
+    sources: "BSP peso–US dollar daily reference rate (pesodollar.xlsx, daily sheet).",
+    sourceHref: "https://www.bsp.gov.ph/statistics/external/pesodollar.xlsx",
+    sourceHrefLabel: "BSP peso-dollar xlsx",
+    lastUpdated: "2026-12-09 (latest observation in file)",
+    gaps:
+      "231 BSP posting days in range; 13 weekdays have no posting (mostly holidays). Refresh via scripts/fetch-php-usd-bsp-daily.py.",
+  },
+  {
     file: "data/airport-passenger-summary.json",
     sources: "MCIAA passenger, cargo, and movement charts for CEB; CAAP Airpasscar Annual 2024 for Davao.",
     sourceHrefs: [
