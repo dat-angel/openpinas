@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script defer src="/_vercel/insights/script.js"></script>
+    <title>Sara Duterte impeachment trial — explained | OpenPinas</title>
+    <meta
+      name="description"
+      content="Plain-language guide to Vice President Sara Duterte's Senate impeachment trial: how the case got here, the remaining charge, vote math, and what a verdict could mean."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #1a1a1a;
+        --muted: #5e5e5e;
+        --paper: #f8f5f0;
+        --accent: #124559;
+        --accent-2: #c44900;
+        --politics: #3a0ca3;
+        --card: #ffffff;
+        --line: #d6cbbd;
+        --shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Source Serif Pro", Georgia, serif;
+        color: var(--ink);
+        background: radial-gradient(1200px 600px at 80% -10%, #f0e7d7 0%, transparent 60%),
+          radial-gradient(800px 500px at 10% 10%, #e6efe7 0%, transparent 55%),
+          var(--paper);
+        line-height: 1.65;
+      }
+
+      header {
+        padding: 32px 24px 20px;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      .breadcrumb {
+        font-size: 14px;
+        color: var(--muted);
+        margin-bottom: 8px;
+        font-family: "Source Sans Pro", Arial, sans-serif;
+      }
+
+      .breadcrumb a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      h1 {
+        font-size: clamp(28px, 4vw, 42px);
+        margin: 0 0 10px;
+        color: var(--politics);
+        line-height: 1.15;
+      }
+
+      .dek {
+        font-size: 18px;
+        color: var(--muted);
+        margin: 0 0 12px;
+      }
+
+      .last-updated {
+        display: inline-block;
+        font-family: "Source Sans Pro", Arial, sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        color: #fff;
+        background: var(--accent);
+        padding: 6px 12px;
+        border-radius: 6px;
+        margin: 8px 0 16px;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin: 16px 0 0;
+        padding: 12px 16px;
+        background: rgba(255, 255, 255, 0.75);
+        border: 1px solid #eadfce;
+        border-radius: 14px;
+        box-shadow: var(--shadow);
+      }
+
+      .nav-links a {
+        color: var(--accent);
+        text-decoration: none;
+        font-family: "Source Sans Pro", Arial, sans-serif;
+        font-weight: 500;
+        padding: 6px 12px;
+        border-radius: 8px;
+        font-size: 14px;
+      }
+
+      .nav-links a:hover {
+        background: rgba(18, 69, 89, 0.1);
+      }
+
+      main {
+        max-width: 900px;
+        margin: 8px auto 60px;
+        padding: 0 24px;
+      }
+
+      .status-box {
+        background: var(--card);
+        border-radius: 16px;
+        padding: 22px 24px;
+        margin-bottom: 28px;
+        box-shadow: var(--shadow);
+        border-left: 4px solid var(--politics);
+      }
+
+      .status-box h2 {
+        margin: 0 0 10px;
+        font-size: 18px;
+        color: var(--politics);
+        font-family: "Source Sans Pro", Arial, sans-serif;
+      }
+
+      .status-box ul {
+        margin: 0;
+        padding-left: 18px;
+        font-size: 15px;
+      }
+
+      .status-box li {
+        margin-bottom: 6px;
+      }
+
+      section.content-block {
+        background: var(--card);
+        border-radius: 16px;
+        padding: 24px 26px;
+        margin-bottom: 20px;
+        box-shadow: var(--shadow);
+      }
+
+      section.content-block h2 {
+        margin: 0 0 14px;
+        font-size: 22px;
+        color: var(--accent);
+      }
+
+      section.content-block h3 {
+        margin: 20px 0 8px;
+        font-size: 17px;
+        color: var(--ink);
+      }
+
+      section.content-block p,
+      section.content-block li {
+        font-size: 15px;
+        color: var(--ink);
+      }
+
+      section.content-block p {
+        margin: 0 0 12px;
+      }
+
+      .sources-inline {
+        font-size: 13px;
+        color: var(--muted);
+        font-family: "Source Sans Pro", Arial, sans-serif;
+        margin-top: 10px;
+      }
+
+      .sources-inline a {
+        color: var(--accent-2);
+        text-decoration: none;
+      }
+
+      .sources-inline a:hover {
+        text-decoration: underline;
+      }
+
+      .article-grid {
+        display: grid;
+        gap: 12px;
+        margin: 12px 0;
+      }
+
+      .article-card {
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 14px 16px;
+        background: #faf8f5;
+      }
+
+      .article-card strong {
+        display: block;
+        font-family: "Source Sans Pro", Arial, sans-serif;
+        color: var(--politics);
+        margin-bottom: 4px;
+      }
+
+      .timeline {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        border-left: 3px solid var(--line);
+      }
+
+      .timeline li {
+        position: relative;
+        padding: 0 0 22px 22px;
+      }
+
+      .timeline li::before {
+        content: "";
+        position: absolute;
+        left: -7px;
+        top: 6px;
+        width: 11px;
+        height: 11px;
+        border-radius: 50%;
+        background: var(--politics);
+        border: 2px solid var(--card);
+      }
+
+      .timeline .date {
+        font-family: "Source Sans Pro", Arial, sans-serif;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 4px;
+      }
+
+      .timeline h3 {
+        margin: 0 0 6px;
+        font-size: 16px;
+      }
+
+      .timeline p {
+        margin: 0 0 8px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      .weekly-ref {
+        font-size: 13px;
+        font-family: "Source Sans Pro", Arial, sans-serif;
+      }
+
+      .weekly-ref a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .watch-list {
+        margin: 0;
+        padding-left: 18px;
+      }
+
+      .watch-list li {
+        margin-bottom: 8px;
+      }
+
+      .sources-section {
+        font-size: 14px;
+      }
+
+      .sources-section ul {
+        padding-left: 18px;
+        margin: 0;
+      }
+
+      .sources-section li {
+        margin-bottom: 8px;
+        word-break: break-word;
+      }
+
+      .sources-section a {
+        color: var(--accent);
+      }
+
+      footer {
+        max-width: 900px;
+        margin: 40px auto;
+        padding: 24px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 14px;
+        border-top: 1px solid var(--line);
+      }
+
+      footer a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+    </style>
+    <link rel="stylesheet" href="/openpinas-theme.css" />
+  </head>
+  <body>
+    <header>
+      <p class="breadcrumb"><a href="/">OpenPinas</a> / <a href="/themes/impeachment.html">Themes</a> / Impeachment</p>
+      <h1>Sara Duterte impeachment trial, explained</h1>
+      <p class="dek">
+        Vice President Sara Duterte is the first Philippine official impeached twice. The Senate trial now hinges on
+        one charge — unexplained wealth — with a verdict vote tentatively set for December 17, 2026.
+      </p>
+      <p class="last-updated" id="page-last-updated">Last updated: December 9, 2026</p>
+      <nav class="nav-links" aria-label="Related pages">
+        <a href="/weekly-reviews/weekly-review-2026-12-05.html">Latest weekly review</a>
+        <a href="/interactive-timeline/index.html?search=Sara%20Duterte%20impeachment">Timeline search</a>
+        <a href="/dynasties/duterte.html">Duterte dynasty page</a>
+        <a href="/dynasties-network-visualization.html#dynasty-DUTERTE_FAMILY">Dynasty map</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="status-box" aria-labelledby="status-heading">
+        <h2 id="status-heading">Where things stand (December 9, 2026)</h2>
+        <ul>
+          <li>
+            The defense rested on <strong>December 4</strong> after Vice President Duterte testified on Article II. The
+            court tentatively scheduled <strong>closing arguments for December 16</strong> and a
+            <strong>verdict vote for December 17</strong> — dates presiding officer Francis Escudero called tentative.
+          </li>
+          <li>
+            Only <strong>Article II (unexplained wealth)</strong> remains. The prosecution withdrew Articles I, III, and IV
+            on October 13 after presenting evidence on financial records.
+          </li>
+          <li>
+            On <strong>December 4</strong>, the Supreme Court <strong>dismissed</strong> petitions challenging the Senate’s
+            September 23 rule that lowered the conviction vote denominator — leaving that formula in place unless another
+            court step intervenes.
+          </li>
+        </ul>
+        <p class="sources-inline">
+          Sources:
+          <a href="https://www.philstar.com/headlines/2026/12/05/2574799/sara-duterte-impeachment-verdict-tentatively-set-dec-17" target="_blank" rel="noopener">Philippine Star</a>,
+          <a href="https://www.gmanetwork.com/news/topstories/nation/1005756/senate-court-allows-prosecution-to-drop-3-impeachment-articles-vs-sara-duterte/story/" target="_blank" rel="noopener">GMA News</a>,
+          <a href="https://www.rappler.com/philippines/supreme-court-rejects-sara-duterte-petition-impeachment-voting-threshold/" target="_blank" rel="noopener">Rappler</a>
+        </p>
+      </section>
+
+      <section class="content-block" id="how-we-got-here">
+        <h2>How we got here</h2>
+        <p>
+          Sara Duterte and President Ferdinand Marcos Jr. won as a tandem in 2022, but their alliance broke down through
+          2025 over budget fights, the ICC arrest of former President Rodrigo Duterte, and impeachment politics.
+        </p>
+        <p>
+          In <strong>July 2025</strong>, the Supreme Court stopped the House’s first impeachment push, ruling that a
+          one-year bar on repeat impeachment had already been triggered. The Court
+          <strong>affirmed that bar on January 29, 2026</strong>, so new complaints could be filed only after
+          <strong>February 6, 2026</strong>.
+        </p>
+        <p>
+          Activists, lawmakers, and clergy filed fresh complaints in February. After committee hearings, the House voted
+          <strong>257–25–9 on May 11, 2026</strong> to impeach Duterte again and transmit four articles to the Senate —
+          the first time a Philippine official was impeached twice.
+        </p>
+        <p>
+          The Senate convened as an impeachment court on <strong>May 18</strong> and opened the trial on
+          <strong>July 6</strong>, amid a leadership fight that eventually seated Sherwin Gatchalian as Senate president
+          while Francis Escudero presided at trial.
+        </p>
+        <p class="sources-inline">
+          Sources:
+          <a href="https://www.rappler.com/philippines/supreme-court-decision-affirms-appeal-sara-duterte-impeachment-unconstitutional/" target="_blank" rel="noopener">Rappler (Jan. 2026)</a>,
+          <a href="https://www.rappler.com/philippines/house-impeaches-vice-president-sara-duterte-may-2026/" target="_blank" rel="noopener">Rappler (May 11)</a>,
+          <a href="https://www.gmanetwork.com/news/topstories/nation/1005756/senate-court-allows-prosecution-to-drop-3-impeachment-articles-vs-sara-duterte/story/" target="_blank" rel="noopener">GMA News</a>
+          · OpenPinas:
+          <a href="/weekly-reviews/weekly-review-2026-05-16.html">week of May 9–16, 2026</a>,
+          <a href="/weekly-reviews/weekly-review-2026-07-11.html">week of July 5–11, 2026</a>
+        </p>
+      </section>
+
+      <section class="content-block" id="charges">
+        <h2>The charges (articles)</h2>
+        <p>
+          The House transmitted <strong>four articles</strong> in May. As of October 13, the Senate court allowed the
+          prosecution to withdraw three and keep only Article II:
+        </p>
+        <div class="article-grid">
+          <div class="article-card">
+            <strong>Article I — Confidential funds (withdrawn)</strong>
+            Alleged misuse of confidential funds at the Office of the Vice President and the Department of Education,
+            totaling a combined <strong>₱612.5 million</strong>, per the House committee report.
+          </div>
+          <div class="article-card">
+            <strong>Article II — Unexplained wealth (active)</strong>
+            Alleged gaps between bank and anti-money laundering records and what Duterte declared in her SALNs. Prosecution
+            witness Alexander Cabrera estimated <strong>₱817.87 million</strong> in unexplained wealth for 2022–2025; the
+            Vice President disputes his methodology.
+          </div>
+          <div class="article-card">
+            <strong>Article III — Bribery (withdrawn)</strong>
+            Alleged monetary gifts to Department of Education officials. The court noted this article was dropped before
+            evidence on it was presented.
+          </div>
+          <div class="article-card">
+            <strong>Article IV — Grave threats / sedition (withdrawn)</strong>
+            Alleged threats against President Marcos, First Lady Liza Araneta-Marcos, and former Speaker Martin Romualdez,
+            and alleged incitement to sedition. Escudero ruled Articles I and IV cannot be revived on the same facts this
+            Congress.
+          </div>
+        </div>
+        <p>
+          A conviction on Article II would remove Duterte from office and bar her from holding public office again,
+          according to the impeachment court’s October 13 ruling on the remaining charge.
+        </p>
+        <p class="sources-inline">
+          Sources:
+          <a href="https://www.rappler.com/philippines/house-impeaches-vice-president-sara-duterte-may-2026/" target="_blank" rel="noopener">Rappler (articles text)</a>,
+          <a href="https://www.gmanetwork.com/news/topstories/nation/1005756/senate-court-allows-prosecution-to-drop-3-impeachment-articles-vs-sara-duterte/story/" target="_blank" rel="noopener">GMA News (Oct. 13)</a>,
+          <a href="https://www.philstar.com/headlines/2026/12/05/2574799/sara-duterte-impeachment-verdict-tentatively-set-dec-17" target="_blank" rel="noopener">Philippine Star (Cabrera figure)</a>
+        </p>
+      </section>
+
+      <section class="content-block" id="trial-now">
+        <h2>What happened in court lately</h2>
+        <p>
+          Prosecutors built the financial case with SALNs, Anti-Money Laundering Council reports, and bank records. The
+          impeachment court admitted most of those documents in early November, then heard defense witnesses challenge the
+          prosecution’s flow-of-funds analysis.
+        </p>
+        <p>
+          The trial paused in late November while the Senate plenary debated the 2027 national budget, then resumed with
+          subpoenas for witnesses tied to company and export records.
+        </p>
+        <p>
+          On <strong>December 4</strong>, Duterte took the witness stand, disclosed two dollar accounts at Philippine
+          Savings Bank (totaling more than <strong>$14,000</strong>), and said those amounts were reflected in her SALNs.
+          The defense rested afterward; lead counsel Sheila Sison objected to the timetable for the defense’s formal offer
+          of evidence, which Escudero set for submission by <strong>December 14</strong>.
+        </p>
+        <p class="sources-inline">
+          Sources:
+          <a href="https://www.rappler.com/philippines/senate-court-admits-prosecution-evidence-sara-duterte-impeachment-trial/" target="_blank" rel="noopener">Rappler</a>,
+          <a href="https://www.rappler.com/philippines/sara-duterte-discloses-2-dollar-accounts-impeachment-trial/" target="_blank" rel="noopener">Rappler (Dec. 4 testimony)</a>,
+          <a href="https://www.philstar.com/headlines/2026/12/05/2574799/sara-duterte-impeachment-verdict-tentatively-set-dec-17" target="_blank" rel="noopener">Philippine Star</a>
+          · OpenPinas:
+          <a href="/weekly-reviews/weekly-review-2026-11-28.html">Nov. 22–28</a>,
+          <a href="/weekly-reviews/weekly-review-2026-12-05.html">Nov. 29–Dec. 5</a>
+        </p>
+      </section>
+
+      <section class="content-block" id="vote-math">
+        <h2>What senators are weighing — and the vote math</h2>
+        <p>
+          Article XI, Section 6 of the 1987 Constitution says no impeachment conviction happens
+          <em>“without the concurrence of two-thirds of all the Members of the Senate.”</em> On the trial’s opening day,
+          <strong>July 6</strong>, Escudero interpreted that as <strong>16 votes</strong> out of 24 senators.
+        </p>
+        <p>
+          On <strong>September 23</strong>, the court voted <strong>13–1</strong> (six senators did not participate) to
+          reconsider and instead base two-thirds on senators who are <em>“legally and factually”</em> able to participate.
+          Reporting at the time said that could mean about <strong>14 votes</strong> if 20 senators remain in the count —
+          the exact number on verdict day depends on absences, detentions, and leave.
+        </p>
+        <p>
+          Duterte, along with senator-judges Robin Padilla and Bong Go, asked the Supreme Court to restore the 16-vote
+          reading. The Court ordered Congress to comment by <strong>December 7</strong>, then on
+          <strong>December 4</strong> dismissed the petitions by majority vote. Defense lawyer Michael Poa said the camp
+          would study further remedies while standing by the 16-vote reading of the Constitution.
+        </p>
+        <p>
+          Senator-judges must decide whether Cabrera’s financial reconstruction and the admitted bank and AMLC records meet
+          the burden on Article II — not whether withdrawn articles still stand.
+        </p>
+        <p class="sources-inline">
+          Sources:
+          <a href="https://www.gmanetwork.com/news/topstories/nation/1003477/sara-duterte-impeachment-trial-day-29-court-overturns-initial-16-conviction-threshold-in-vp-trial/story/" target="_blank" rel="noopener">GMA News (Sept. 23)</a>,
+          <a href="https://www.rappler.com/philippines/sc-orders-senate-house-comment-sara-duterte-petition-lower-conviction-threshold/" target="_blank" rel="noopener">Rappler (SC comment order)</a>,
+          <a href="https://www.rappler.com/philippines/supreme-court-rejects-sara-duterte-petition-impeachment-voting-threshold/" target="_blank" rel="noopener">Rappler (SC dismissal)</a>
+          · OpenPinas:
+          <a href="/weekly-reviews/weekly-review-2026-09-26.html">Sept. 20–26, 2026</a>
+        </p>
+      </section>
+
+      <section class="content-block" id="outcomes">
+        <h2>Possible outcomes — and what they mean</h2>
+        <h3>If the Senate convicts</h3>
+        <p>
+          Duterte is removed as vice president and disqualified from public office. President Marcos may then nominate a
+          replacement from sitting members of the House or Senate; both chambers must confirm that nominee by a majority
+          vote, voting separately (Article VII, Section 9).
+        </p>
+        <p>
+          That would end her path to the 2028 presidency through election — Rappler noted in May that a conviction would
+          shatter her stated Malacañang bid. In December, lawmakers and Malacañang began discussing qualities Marcos might
+          want in a nominee, but <strong>no official nominee</strong> has been named; names floated in media remain
+          speculation.
+        </p>
+        <h3>If the Senate acquits</h3>
+        <p>
+          Duterte stays vice president for the rest of the term. Outside court in October, she said she would not resign
+          and still planned a 2028 presidential run, so an acquittal would keep her in the national election conversation.
+        </p>
+        <h3>For ordinary Filipinos and overseas voters</h3>
+        <ul>
+          <li>
+            <strong>Stability:</strong> A mid-December verdict lands just before the holidays and could change who is
+            second in the line of presidential succession.
+          </li>
+          <li>
+            <strong>Accountability signal:</strong> The trial is a live test of whether Congress can finish an impeachment
+            case after the 2025 Supreme Court reset — separate from Rodrigo Duterte’s parallel ICC trial in The Hague.
+          </li>
+          <li>
+            <strong>2028 politics:</strong> Conviction removes a front-running opposition figure; acquittal keeps the
+            Marcos–Duterte split on the ballot math for the next cycle.
+          </li>
+          <li>
+            <strong>Budget and pork:</strong> OpenPinas weekly coverage tied impeachment votes to 2027 public-works
+            allocations — a reminder that institutional fights spill into district spending, not just Manila drama.
+          </li>
+        </ul>
+        <p class="sources-inline">
+          Sources:
+          <a href="https://www.rappler.com/newsbreak/inside-track/sara-duterte-convicted-who-will-succeed-her/" target="_blank" rel="noopener">Rappler (succession)</a>,
+          <a href="https://www.rappler.com/newsbreak/inside-track/qualities-vice-president-marcos-replacement-scenario-sara-duterte-convicted/" target="_blank" rel="noopener">Rappler (Dec. 9)</a>,
+          <a href="https://www.gmanetwork.com/news/topstories/nation/1005756/senate-court-allows-prosecution-to-drop-3-impeachment-articles-vs-sara-duterte/story/" target="_blank" rel="noopener">GMA News</a>,
+          <a href="https://www.rappler.com/philippines/house-impeaches-vice-president-sara-duterte-may-2026/" target="_blank" rel="noopener">Rappler (May 11)</a>
+        </p>
+      </section>
+
+      <section class="content-block" id="timeline">
+        <h2>Timeline</h2>
+        <ul class="timeline">
+          <li>
+            <p class="date">July 25, 2025</p>
+            <h3>Supreme Court voids first impeachment</h3>
+            <p>One-year bar prevents a Senate trial on the 2025 complaint.</p>
+            <p class="weekly-ref">OpenPinas: <a href="/dynasties/duterte.html">Duterte dynasty archive</a></p>
+          </li>
+          <li>
+            <p class="date">January 29, 2026</p>
+            <h3>SC affirms bar; new complaints allowed from February 6</h3>
+            <p class="weekly-ref">OpenPinas: <a href="/weekly-reviews/weekly-review-2026-01-31.html">week of Jan. 24–31</a></p>
+          </li>
+          <li>
+            <p class="date">February 2, 2026</p>
+            <h3>Fresh impeachment complaints filed</h3>
+            <p class="weekly-ref">OpenPinas: <a href="/weekly-reviews/weekly-review-2026-02-08.html">week of Feb. 2–8</a></p>
+          </li>
+          <li>
+            <p class="date">May 11, 2026</p>
+            <h3>House impeaches Duterte 257–25–9; four articles transmitted</h3>
+            <p class="weekly-ref">OpenPinas: <a href="/weekly-reviews/weekly-review-2026-05-16.html">week of May 9–16</a></p>
+          </li>
+          <li>
+            <p class="date">May 18 – July 6, 2026</p>
+            <h3>Senate impeachment court convenes; trial opens July 6</h3>
+            <p class="weekly-ref">OpenPinas: <a href="/weekly-reviews/weekly-review-2026-05-23.html">May 16–23</a>,
+              <a href="/weekly-reviews/weekly-review-2026-07-11.html">July 5–11</a></p>
+          </li>
+          <li>
+            <p class="date">September 23, 2026</p>
+            <h3>Conviction threshold formula changed</h3>
+            <p class="weekly-ref">OpenPinas: <a href="/weekly-reviews/weekly-review-2026-09-26.html">Sept. 20–26</a></p>
+          </li>
+          <li>
+            <p class="date">October 13, 2026</p>
+            <h3>Three articles withdrawn; only unexplained wealth remains</h3>
+            <p class="weekly-ref">OpenPinas: <a href="/weekly-reviews/weekly-review-2026-10-17.html">Oct. 11–17</a></p>
+          </li>
+          <li>
+            <p class="date">November 9, 2026</p>
+            <h3>Defense case opens</h3>
+            <p class="weekly-ref">OpenPinas: <a href="/weekly-reviews/weekly-review-2026-11-14.html">Nov. 8–14</a></p>
+          </li>
+          <li>
+            <p class="date">December 4, 2026</p>
+            <h3>VP testifies; defense rests; SC dismisses threshold petitions</h3>
+            <p class="weekly-ref">OpenPinas: <a href="/weekly-reviews/weekly-review-2026-12-05.html">Nov. 29–Dec. 5</a></p>
+          </li>
+          <li>
+            <p class="date">Tentative — December 16–17, 2026</p>
+            <h3>Closing arguments, then verdict vote</h3>
+            <p>Escudero stressed these dates are tentative and subject to schedule shifts.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="content-block" id="watch">
+        <h2>What to watch next</h2>
+        <ul class="watch-list">
+          <li>
+            <strong>December 14:</strong> Deadline for the defense’s formal offer of evidence (10 days from December 4 per
+            Escudero’s ruling).
+          </li>
+          <li>
+            <strong>December 16 (tentative, 3 p.m.):</strong> One hour each for prosecution and defense closing arguments.
+          </li>
+          <li>
+            <strong>December 17 (tentative, 10 a.m.):</strong> Senator-judges explain votes; Escudero said he would vote
+            last. The exact number of votes needed to convict depends on how many senators are counted as able to
+            participate that day.
+          </li>
+          <li>
+            <strong>After the SC dismissal:</strong> Whether the defense files further challenges to the September 23 vote
+            formula before or after a verdict.
+          </li>
+        </ul>
+        <p class="sources-inline">
+          Sources:
+          <a href="https://www.philstar.com/headlines/2026/12/05/2574799/sara-duterte-impeachment-verdict-tentatively-set-dec-17" target="_blank" rel="noopener">Philippine Star</a>,
+          <a href="https://www.rappler.com/philippines/supreme-court-rejects-sara-duterte-petition-impeachment-voting-threshold/" target="_blank" rel="noopener">Rappler</a>
+        </p>
+      </section>
+
+      <section class="content-block sources-section" id="all-sources">
+        <h2>Sources used on this page</h2>
+        <p style="font-size: 14px; color: var(--muted);">
+          Every factual claim above is tied to at least one of these outlets. OpenPinas weekly editions are listed where
+          they covered the event.
+        </p>
+        <ul>
+          <li><a href="https://www.rappler.com/philippines/house-impeaches-vice-president-sara-duterte-may-2026/" target="_blank" rel="noopener">Rappler — House impeaches VP Sara Duterte for a second time (May 11, 2026)</a></li>
+          <li><a href="https://www.rappler.com/philippines/supreme-court-decision-affirms-appeal-sara-duterte-impeachment-unconstitutional/" target="_blank" rel="noopener">Rappler — SC affirms barring of VP Sara Duterte impeachment (Jan. 29, 2026)</a></li>
+          <li><a href="https://www.gmanetwork.com/news/topstories/nation/1005756/senate-court-allows-prosecution-to-drop-3-impeachment-articles-vs-sara-duterte/story/" target="_blank" rel="noopener">GMA News — Senate court allows prosecution to drop 3 articles (Oct. 13, 2026)</a></li>
+          <li><a href="https://www.gmanetwork.com/news/topstories/nation/1003477/sara-duterte-impeachment-trial-day-29-court-overturns-initial-16-conviction-threshold-in-vp-trial/story/" target="_blank" rel="noopener">GMA News — Court overturns initial 16-vote threshold (Sept. 23, 2026)</a></li>
+          <li><a href="https://www.rappler.com/philippines/senate-court-admits-prosecution-evidence-sara-duterte-impeachment-trial/" target="_blank" rel="noopener">Rappler — Senate court admits prosecution evidence</a></li>
+          <li><a href="https://www.rappler.com/philippines/sara-duterte-discloses-2-dollar-accounts-impeachment-trial/" target="_blank" rel="noopener">Rappler — Sara Duterte discloses 2 dollar accounts (Dec. 4, 2026)</a></li>
+          <li><a href="https://www.philstar.com/headlines/2026/12/05/2574799/sara-duterte-impeachment-verdict-tentatively-set-dec-17" target="_blank" rel="noopener">Philippine Star — Verdict tentatively set Dec. 17 (Dec. 5, 2026)</a></li>
+          <li><a href="https://www.rappler.com/philippines/sc-orders-senate-house-comment-sara-duterte-petition-lower-conviction-threshold/" target="_blank" rel="noopener">Rappler — SC orders Congress to comment on conviction threshold petition (Dec. 3, 2026)</a></li>
+          <li><a href="https://www.rappler.com/philippines/supreme-court-rejects-sara-duterte-petition-impeachment-voting-threshold/" target="_blank" rel="noopener">Rappler — SC rejects Sara Duterte petition on impeachment voting threshold (Dec. 9, 2026)</a></li>
+          <li><a href="https://www.rappler.com/newsbreak/inside-track/sara-duterte-convicted-who-will-succeed-her/" target="_blank" rel="noopener">Rappler — Who will be VP if Sara Duterte is convicted? (Oct. 27, 2026)</a></li>
+          <li><a href="https://www.rappler.com/newsbreak/inside-track/qualities-vice-president-marcos-replacement-scenario-sara-duterte-convicted/" target="_blank" rel="noopener">Rappler — What should Marcos look for in a replacement? (Dec. 9, 2026)</a></li>
+          <li><a href="https://www.gmanetwork.com/news/topstories/nation/1011740/sara-duterte-impeachment-trial-day-49-vp-takes-the-witness-stand/story/" target="_blank" rel="noopener">GMA News — VP takes the witness stand (Dec. 4, 2026)</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>Part of the <a href="https://github.com/dat-angel/openpinas">OpenPinas</a> project — open data on Philippine power structures.</p>
+      <p>
+        <a href="/">Home</a> ·
+        <a href="/weekly-reviews/index.html">Weekly reviews</a> ·
+        <a href="/interactive-timeline/index.html">Timeline</a>
+      </p>
+    </footer>
+    <script src="/openpinas-nav.js" defer></script>
+  </body>
+</html>
