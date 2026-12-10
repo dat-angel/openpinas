@@ -136,6 +136,47 @@ export default function HomePageNative() {
         </a>
       </header>
 
+      <section
+        aria-label="Theme explainer"
+        style={{
+          background: "#0f1a3d",
+          color: "#fff",
+          padding: `22px ${edgePad}`,
+          display: "flex",
+          flexWrap: "wrap",
+          gap: "14px 28px",
+          alignItems: "center",
+          justifyContent: "space-between",
+        }}
+      >
+        <div style={{ maxWidth: 640 }}>
+          <p style={{ margin: "0 0 6px", fontSize: 11, fontWeight: 600, letterSpacing: "0.1em", textTransform: "uppercase", color: "#9eb4ff" }}>
+            Theme hub
+          </p>
+          <h2 style={{ margin: "0 0 6px", fontSize: "clamp(18px, 2.8vw, 24px)", fontWeight: 700, lineHeight: 1.25 }}>
+            Sara Duterte impeachment trial — plain-language explainer
+          </h2>
+          <p style={{ margin: 0, fontSize: 15, lineHeight: 1.5, color: "#d4dcff" }}>
+            How the case reached the Senate, what Article II alleges, the disputed conviction vote math, and what a tentative December 17 verdict could mean.
+          </p>
+        </div>
+        <a
+          href="/themes/impeachment.html"
+          style={{
+            background: "#fff",
+            color: "#0f1a3d",
+            padding: "11px 18px",
+            borderRadius: 6,
+            fontWeight: 700,
+            fontSize: 14,
+            textDecoration: "none",
+            whiteSpace: "nowrap",
+          }}
+        >
+          Read explainer →
+        </a>
+      </section>
+
       {/* Special report band: shown only inside the report's feature window */}
       {featured ? (
         <section
