@@ -150,7 +150,7 @@ export default function HomePageNative() {
             Sara Duterte impeachment trial — plain-language explainer
           </h2>
           <p style={{ margin: 0, fontSize: 15, lineHeight: 1.5, color: "#d4dcff" }}>
-            How the case reached the Senate, what Article II alleges, the disputed conviction vote math, and what a December 17 verdict could mean.
+            How the case reached the Senate, what Article II alleges, the disputed conviction vote math, and what a tentative December 17 verdict could mean.
           </p>
         </div>
         <a
