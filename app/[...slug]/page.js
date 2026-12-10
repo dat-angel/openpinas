@@ -93,6 +93,21 @@ export default async function LegacyPage({ params }) {
   if (file === "when-to-go-manila.html") {
     return <WhenToGoManilaPage />;
   }
+  if (file === "php-usd-tracker-2026.html") {
+    return renderLegacyVisualization(file, {
+      title: "PHP / USD Tracker (2026)",
+      kicker: "Cost of living",
+      description:
+        "Daily Bangko Sentral peso–dollar reference rate from the start of 2026, with headline stats and sourced notes on major moves that affected remittances and import prices.",
+      dataLinks: [
+        { href: "/data/php-usd-daily-2026.json", label: "Daily BSP rates JSON" },
+      ],
+      relatedLinks: [
+        { href: "/when-to-go-manila.html", label: "When to go (2025 FX + air traffic)" },
+        { href: "/weekly-reviews/index.html", label: "Weekly reviews" },
+      ],
+    });
+  }
   if (file === "dynasties-network-visualization.html") {
     return <DynastyNetworkMapPage />;
   }

@@ -38,3 +38,13 @@ copy(
   "public/dynasty-map/philippine-political-dynasties-network-2025.json"
 );
 copy("philippines-2026-timeline.json", "public/dynasty-map/philippines-2026-timeline.json");
+
+const dataDir = path.join(root, "public/data");
+fs.mkdirSync(dataDir, { recursive: true });
+for (const file of [
+  "php-usd-daily-2026.json",
+  "php-usd-weekly-2025.json",
+  "airport-passenger-summary.json",
+]) {
+  copy(path.join("data", file), path.join("public/data", file));
+}

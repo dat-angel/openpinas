@@ -114,5 +114,6 @@ export const KNOWN_HTML_PATHS = [
   'weekly-reviews/weekly-review-2026-03-29.html',
   'weekly-reviews/weekly-review-template.html',
   'when-to-go-manila.html',
+  'php-usd-tracker-2026.html',
   'themes/impeachment.html'
 ];
