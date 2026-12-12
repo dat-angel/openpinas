@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "weekEnding": "2026-12-12",
+  "weekLabel": "December 6 – December 12, 2026",
+  "title": "OpenPinas: Weekly News Review",
+  "lastUpdated": "December 13, 2026",
+  "stats": [
+    {
+      "number": "7",
+      "label": "Stories"
+    }
+  ],
+  "eventSections": [
+    {
+      "title": "Political",
+      "articles": [
+        {
+          "timeDatetime": "2026-12-12",
+          "timeDisplay": "December 12, 2026",
+          "category": "Political",
+          "categoryClass": "political",
+          "borderColor": "#3a0ca3",
+          "headline": "2027 budget clears Senate final reading; bicam opens with watchdogs inside for first time",
+          "descriptionHtml": "<p>After last week’s Senate debate pause for impeachment, the chamber passed the ₱7.2-trillion 2027 national budget on final reading December 10, with President Marcos certifying the bill urgent to avoid a reenacted budget. Bicameral talks opened December 12 at the PICC with live coverage and in-person seats for budget watchdogs, while leaders warned ratification could slip to Christmas Eve if a report is not ready by Sunday.</p>",
+          "sourceLinks": [
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/top-stories/2026/12/10/800002/senate-oks-p7-2-t-2027-budget-on-final-reading/"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/topstories/nation/1012427/bicam-deliberations-for-2027-budget-begin/story/"
+            },
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/civil-society-organizations-2027-budget-bicam-in-person/"
+            },
+            {
+              "label": "Philippine Daily Inquirer",
+              "href": "https://newsinfo.inquirer.net/2355707/christmas-eve-budget-ratification-looms-if-no-bicam-report-by-sunday"
+            }
+          ],
+          "diasporaImpact": "Health, education, and railway line items in the 2027 bill shape services families at home rely on while Congress races the holiday calendar.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-12&search=2027%20budget%20clears%20Senate%20final%20reading%3B%20bicam%20opens%20with%20watchdogs%20inside%20for%20first%20time"
+        },
+        {
+          "timeDatetime": "2026-12-09",
+          "timeDisplay": "December 9, 2026",
+          "category": "Political",
+          "categoryClass": "political",
+          "borderColor": "#3a0ca3",
+          "headline": "Supreme Court rejects Sara Duterte impeachment vote-threshold petition; verdict set December 17",
+          "descriptionHtml": "<p>A week after Sara Duterte testified and the court invited congressional comments on vote rules, the Supreme Court en banc dismissed her consolidated petition and similar filings by senator-judges Robin Padilla and Bong Go, upholding the impeachment court’s 14-vote conviction threshold. The Senate court now eyes a verdict December 17 around 6–7 p.m., while it summoned analyst Maria Lourdes Tiquia over a ₱3-billion bribery claim and Senator Lacson pushed to probe the allegation.</p>",
+          "sourceLinks": [
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/supreme-court-rejects-sara-duterte-petition-impeachment-voting-threshold/"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/the-nation/2026/12/09/799912/tribunal-upholds-14-vote-threshold-in-vp-dutertes-impeachment-trial/"
+            },
+            {
+              "label": "Philippine Daily Inquirer",
+              "href": "https://newsinfo.inquirer.net/2356482/impeachment-court-eyes-sara-duterte-trial-verdict-by-6-7-p-m-on-dec-17"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/topstories/nation/1012412/lacson-calls-for-senate-probe-on-political-analyst-s-p3-b-bribery-claim/story/"
+            },
+            {
+              "label": "Philippine Star",
+              "href": "https://www.philstar.com/headlines/2026/12/12/2576389/lacson-seeks-probe-analysts-p3-b-bribery-claim-sara-duterte-impeachment"
+            }
+          ],
+          "diasporaImpact": "A mid-December conviction vote after the High Court ruling could change national leadership before the holidays.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-09&search=Supreme%20Court%20rejects%20Sara%20Duterte%20impeachment%20vote-threshold%20petition%3B%20verdict%20set%20December%2017",
+          "dynastyLinks": [
+            {
+              "label": "Duterte Dynasty",
+              "href": "/dynasties-network-visualization.html#dynasty-DUTERTE_FAMILY"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "articles": [
+        {
+          "timeDatetime": "2026-12-10",
+          "timeDisplay": "December 10, 2026",
+          "category": "Legal",
+          "categoryClass": "legal",
+          "borderColor": "#1e3a5f",
+          "headline": "ICC drug-war trial pauses to January 12 after witnesses describe systematic killings",
+          "descriptionHtml": "<p>Following opening testimony from Maria Ressa and Philip Alston last week, ICC Trial Chamber III heard from professor Sol Iglesias and photojournalists Raffy Lerma and Vincent Go, who told the court drug-war killings followed systematic, centrally controlled patterns. The chamber adjourned December 10 after Go’s testimony, with the next evidentiary block scheduled January 12 to February 19.</p>",
+          "sourceLinks": [
+            {
+              "label": "Philippine Star",
+              "href": "https://www.philstar.com/headlines/2026/12/12/2576245/dutertes-trial-adjourns-until-january-12"
+            },
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/photojournalists-work-gives-duterte-drug-war-victims-voice-icc-trial/"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/topstories/nation/1012393/despite-emotional-toll-icc-trial-offers-drug-war-victims-families-chance-to-reclaim-dignity/story/"
+            },
+            {
+              "label": "Philippine Daily Inquirer",
+              "href": "https://globalnation.inquirer.net/352429/icymi-rodrigo-dutertes-icc-trial-week-2-dec-7-10-2026"
+            }
+          ],
+          "diasporaImpact": "Week-two witness accounts link home-front drug-war debates to evidence families cannot access in Philippine courts.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-10&search=ICC%20drug-war%20trial%20pauses%20to%20January%2012%20after%20witnesses%20describe%20systematic%20killings",
+          "dynastyLinks": [
+            {
+              "label": "Duterte Dynasty",
+              "href": "/dynasties-network-visualization.html#dynasty-DUTERTE_FAMILY"
+            }
+          ]
+        },
+        {
+          "timeDatetime": "2026-12-09",
+          "timeDisplay": "December 9, 2026",
+          "category": "Legal",
+          "categoryClass": "legal",
+          "borderColor": "#1e3a5f",
+          "headline": "Sandiganbayan orders arrest of Legarda, Leviste, and Cusi in ₱35.8B solar plunder case",
+          "descriptionHtml": "<p>Days after the Ombudsman filed plunder charges, the Sandiganbayan’s Fourth Division ordered the arrest without bail of Senator Loren Legarda, Rep. Leandro Leviste, and former energy secretary Alfonso Cusi December 9. A hold-departure order had been issued December 8, and the Bureau of Immigration said Legarda and her son were abroad while Cusi remained in the Philippines as extradition steps were discussed.</p>",
+          "sourceLinks": [
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/business/sandiganbayan-orders-arrests-loren-legarda-leandro-leviste-alfonso-cusi-plunder/"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/the-nation/2026/12/09/799911/sandiganbayan-orders-arrest-of-legarda-leviste-and-cusi/"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/the-nation/2026/12/10/800213/bi-says-legarda-son-abroad-cusi-in-phl/"
+            },
+            {
+              "label": "Philippine Daily Inquirer",
+              "href": "https://newsinfo.inquirer.net/2355155/court-orders-arrest-of-legarda-leviste-cusi-in-solar-deals-case"
+            }
+          ],
+          "diasporaImpact": "An impeachment-court judge abroad on medical leave and contested solar contracts could shift both power policy and the Senate trial lineup.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-09&search=Sandiganbayan%20orders%20arrest%20of%20Legarda%2C%20Leviste%2C%20and%20Cusi%20in%20%E2%82%B135.8B%20solar%20plunder%20case"
+        }
+      ]
+    },
+    {
+      "title": "Economic",
+      "articles": [
+        {
+          "timeDatetime": "2026-12-11",
+          "timeDisplay": "December 11, 2026",
+          "category": "Economic",
+          "categoryClass": "economic",
+          "borderColor": "#3a0ca3",
+          "headline": "Peso hits record intraday low as October jobless rate rises to 5.7%; fuel prices climb",
+          "descriptionHtml": "<p>After November’s slightly cooler inflation print last week, the peso touched a new intraday low of ₱64.25 per dollar December 11, building on a record close December 7. PSA data December 9 showed unemployment rising to 5.7% in October with 3.02 million jobless, and pump prices increased December 8, ending four straight weeks of rollbacks on tighter supply and firm global oil.</p>",
+          "sourceLinks": [
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/money/economy/1012315/peso-touches-new-record-low-of-p64-25-1-on-intraday-trading/story/"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/top-stories/2026/12/07/799436/peso-sinks-to-fresh-record-low-on-fed-rate-hike-bets/"
+            },
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/business/unemployment-rate-philippines-october-2026/"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/top-stories/2026/12/09/799702/philippine-jobless-rate-rises-to-5-7-in-october/"
+            },
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/business/fuel-prices-adjustments-december-8-2026/"
+            }
+          ],
+          "diasporaImpact": "Weaker peso and higher fuel widen the gap between remittances sent home and everyday costs for families in the Philippines.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-11&search=Peso%20hits%20record%20intraday%20low%20as%20October%20jobless%20rate%20rises%20to%205.7%25%3B%20fuel%20prices%20climb"
+        }
+      ]
+    },
+    {
+      "title": "OFW/Diaspora",
+      "articles": [
+        {
+          "timeDatetime": "2026-12-10",
+          "timeDisplay": "December 10, 2026",
+          "category": "OFW/Diaspora",
+          "categoryClass": "ofw",
+          "borderColor": "#0b6e4f",
+          "headline": "Authorities arrest recruiters as families race to bring home Filipinos sent to Russia’s war",
+          "descriptionHtml": "<p>Building on last week’s POW reports and Moscow extraction talks, the NBI and DMW announced arrests of recruiters December 9–10 over schemes that lured workers from Dubai into Russian military training. Manila and Moscow coordinated aid efforts, Ukraine raised concern over Filipino casualties, and families told reporters they are racing to repatriate relatives before new frontline deployments.</p>",
+          "sourceLinks": [
+            {
+              "label": "Philippine Daily Inquirer",
+              "href": "https://globalnation.inquirer.net/352179/3-recruiters-nabbed-over-scheme-to-deploy-ofws-to-russian-military"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/the-nation/2026/12/09/799905/phl-russia-coordinating-to-aid-filipinos-recruited-into-military-service/"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/pinoyabroad/dispatch/1012417/ukraine-airs-concern-over-reported-filipino-death-recruitment-in-russia/story/"
+            },
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/overseas-filipinos/families-race-bring-home-filipinos-recruited-dubai-russia-war/"
+            }
+          ],
+          "diasporaImpact": "High-paying “civilian” Gulf offers that route workers into Russia’s army remain a trafficking risk for diaspora networks.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-10&search=Authorities%20arrest%20recruiters%20as%20families%20race%20to%20bring%20home%20Filipinos%20sent%20to%20Russia%E2%80%99s%20war"
+        }
+      ]
+    },
+    {
+      "title": "Natural Disasters",
+      "articles": [
+        {
+          "timeDatetime": "2026-12-09",
+          "timeDisplay": "December 9, 2026",
+          "category": "Natural Disasters",
+          "categoryClass": "disaster",
+          "borderColor": "#d00000",
+          "headline": "PAGASA sees neutral conditions before any La Niña; agencies downplay Metro water crisis",
+          "descriptionHtml": "<p>After last week’s warnings that supersized El Niño could run into 2027, PAGASA told the House December 9 the Philippines should pass through neutral weather before any La Niña, with drought impacts lingering into early 2027. MWSS said Metro Manila should avoid a water crisis, and officials pointed to renewables to offset hydro losses as dry conditions drag on farm jobs.</p>",
+          "sourceLinks": [
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/the-nation/2026/12/09/799907/no-immediate-la-nina-expected-after-el-nino-pagasa-tells-house/"
+            },
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/business/no-metro-manila-water-crisis-expected-super-el-nino-mwss/"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/bloomberg/2026/12/07/799204/philippines-bets-on-renewables-to-counter-el-nino-hydro-loss/"
+            }
+          ],
+          "diasporaImpact": "Longer dry spells still threaten farm incomes and rice costs even if La Niña is not immediate.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-09&search=PAGASA%20sees%20neutral%20conditions%20before%20any%20La%20Ni%C3%B1a%3B%20agencies%20downplay%20Metro%20water%20crisis"
+        }
+      ]
+    }
+  ],
+  "prevWeekEnding": "2026-12-05"
+}

@@ -2,6 +2,12 @@
   "version": 1,
   "reviews": [
     {
+      "weekEnding": "2026-12-12",
+      "weekLabel": "December 6 – December 12, 2026",
+      "eventCount": 7,
+      "prevWeekEnding": "2026-12-05"
+    },
+    {
       "weekEnding": "2026-12-05",
       "weekLabel": "November 29 – December 5, 2026",
       "eventCount": 7,
