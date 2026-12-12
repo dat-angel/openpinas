@@ -150,6 +150,35 @@
           ],
           "diasporaImpact": "An impeachment-court judge abroad on medical leave and contested solar contracts could shift both power policy and the Senate trial lineup.",
           "headlineHref": "/interactive-timeline/index.html?date=2026-12-09&search=Sandiganbayan%20orders%20arrest%20of%20Legarda%2C%20Leviste%2C%20and%20Cusi%20in%20%E2%82%B135.8B%20solar%20plunder%20case"
+        },
+        {
+          "timeDatetime": "2026-12-11",
+          "timeDisplay": "December 11, 2026",
+          "category": "Legal",
+          "categoryClass": "legal",
+          "borderColor": "#1e3a5f",
+          "headline": "Sandiganbayan orders arrest of Gardiola and daughters over ₱186M Baliwag flood projects",
+          "descriptionHtml": "<p>After earlier flood-corruption arrests, the Sandiganbayan’s First and Seventh Divisions issued warrants and hold-departure orders December 11 against party-list Rep. Edwin Gardiola, his two daughters, and 17 others over three alleged ₱186 million flood projects in Baliwag, Bulacan. Former Speaker Martin Romualdez said December 8 he would not present countervailing evidence in his flood-plunder bail case, while Malacañang said President Marcos wants no cover-up in Cebu’s flood probe.</p>",
+          "sourceLinks": [
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/sandiganbayan-orders-arrest-edwin-gardiola-daughters-malversation-graft/"
+            },
+            {
+              "label": "Philippine Daily Inquirer",
+              "href": "https://newsinfo.inquirer.net/2354323/arrest-warrant-issued-vs-lawmaker-over-p186-m-flood-control-projects"
+            },
+            {
+              "label": "Philippine Daily Inquirer",
+              "href": "https://newsinfo.inquirer.net/2354261/romualdez-wont-present-countervailing-evidence-in-bail-hearing"
+            },
+            {
+              "label": "Philippine Daily Inquirer",
+              "href": "https://newsinfo.inquirer.net/2354114/marcos-wants-no-cover-up-in-cebu-flood-control-probe-palace"
+            }
+          ],
+          "diasporaImpact": "Flood-control graft cases test whether disaster funds actually shield the communities overseas workers’ families live in.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-11&search=Sandiganbayan%20orders%20arrest%20of%20Gardiola%20and%20daughters%20over%20%E2%82%B1186M%20Baliwag%20flood%20projects"
         }
       ]
     },
@@ -226,36 +255,6 @@
           ],
           "diasporaImpact": "High-paying “civilian” Gulf offers that route workers into Russia’s army remain a trafficking risk for diaspora networks.",
           "headlineHref": "/interactive-timeline/index.html?date=2026-12-10&search=Authorities%20arrest%20recruiters%20as%20families%20race%20to%20bring%20home%20Filipinos%20sent%20to%20Russia%E2%80%99s%20war"
-        }
-      ]
-    },
-    {
-      "title": "Natural Disasters",
-      "articles": [
-        {
-          "timeDatetime": "2026-12-09",
-          "timeDisplay": "December 9, 2026",
-          "category": "Natural Disasters",
-          "categoryClass": "disaster",
-          "borderColor": "#d00000",
-          "headline": "PAGASA sees neutral conditions before any La Niña; agencies downplay Metro water crisis",
-          "descriptionHtml": "<p>After last week’s warnings that supersized El Niño could run into 2027, PAGASA told the House December 9 the Philippines should pass through neutral weather before any La Niña, with drought impacts lingering into early 2027. MWSS said Metro Manila should avoid a water crisis, and officials pointed to renewables to offset hydro losses as dry conditions drag on farm jobs.</p>",
-          "sourceLinks": [
-            {
-              "label": "BusinessWorld",
-              "href": "https://bworldonline.com/the-nation/2026/12/09/799907/no-immediate-la-nina-expected-after-el-nino-pagasa-tells-house/"
-            },
-            {
-              "label": "Rappler",
-              "href": "https://www.rappler.com/business/no-metro-manila-water-crisis-expected-super-el-nino-mwss/"
-            },
-            {
-              "label": "BusinessWorld",
-              "href": "https://bworldonline.com/bloomberg/2026/12/07/799204/philippines-bets-on-renewables-to-counter-el-nino-hydro-loss/"
-            }
-          ],
-          "diasporaImpact": "Longer dry spells still threaten farm incomes and rice costs even if La Niña is not immediate.",
-          "headlineHref": "/interactive-timeline/index.html?date=2026-12-09&search=PAGASA%20sees%20neutral%20conditions%20before%20any%20La%20Ni%C3%B1a%3B%20agencies%20downplay%20Metro%20water%20crisis"
         }
       ]
     }
