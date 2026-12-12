@@ -1,8 +1,8 @@
 {
-  "generated_date": "2026-12-13",
+  "generated_date": "2026-12-12",
   "generated_date_note": "Latest last_updated/lastUpdated date among scanned JSON files. Not a build timestamp.",
   "counting_rule": "Every external http(s) URL occurrence is counted. A URL repeated across files or within a file counts each time. Relative paths and OpenPinas/GitHub self-links are excluded.",
-  "total_links": 2457,
+  "total_links": 2459,
   "outlet_count": 170,
   "files_scanned": [
     "philippines-2026-timeline.json",
@@ -83,7 +83,7 @@
     },
     {
       "name": "Inquirer",
-      "count": 192
+      "count": 194
     },
     {
       "name": "Wikipedia",
@@ -149,7 +149,7 @@
     },
     {
       "name": "Inquirer",
-      "count": 192
+      "count": 194
     },
     {
       "name": "Wikipedia",

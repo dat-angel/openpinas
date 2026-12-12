@@ -3,7 +3,7 @@
   "weekEnding": "2026-12-12",
   "weekLabel": "December 6 – December 12, 2026",
   "title": "OpenPinas: Weekly News Review",
-  "lastUpdated": "December 13, 2026",
+  "lastUpdated": "December 12, 2026",
   "stats": [
     {
       "number": "7",
@@ -21,7 +21,7 @@
           "categoryClass": "political",
           "borderColor": "#3a0ca3",
           "headline": "2027 budget clears Senate final reading; bicam opens with watchdogs inside for first time",
-          "descriptionHtml": "<p>After last week’s Senate debate pause for impeachment, the chamber passed the ₱7.2-trillion 2027 national budget on final reading December 10, with President Marcos certifying the bill urgent to avoid a reenacted budget. Bicameral talks opened December 12 at the PICC with live coverage and in-person seats for budget watchdogs, while leaders warned ratification could slip to Christmas Eve if a report is not ready by Sunday.</p>",
+          "descriptionHtml": "<p>After last week’s Senate debate pause for impeachment, the chamber passed the ₱7.2-trillion 2027 budget on final reading December 10 as President Marcos certified the bill urgent. Bicam opened December 12 at the PICC with live coverage and in-person budget watchdog seats, while leaders warned ratification could slip to Christmas Eve without a bicam report by Sunday.</p>",
           "sourceLinks": [
             {
               "label": "BusinessWorld",
@@ -49,8 +49,8 @@
           "category": "Political",
           "categoryClass": "political",
           "borderColor": "#3a0ca3",
-          "headline": "Supreme Court rejects Sara Duterte impeachment vote-threshold petition; verdict set December 17",
-          "descriptionHtml": "<p>A week after Sara Duterte testified and the court invited congressional comments on vote rules, the Supreme Court en banc dismissed her consolidated petition and similar filings by senator-judges Robin Padilla and Bong Go, upholding the impeachment court’s 14-vote conviction threshold. The Senate court now eyes a verdict December 17 around 6–7 p.m., while it summoned analyst Maria Lourdes Tiquia over a ₱3-billion bribery claim and Senator Lacson pushed to probe the allegation.</p>",
+          "headline": "Supreme Court rejects Sara Duterte impeachment vote-threshold petition; verdict expected December 17",
+          "descriptionHtml": "<p>A week after Sara Duterte testified, the Supreme Court en banc dismissed her petition and filings by Senators Robin Padilla and Bong Go, upholding the impeachment court’s 14-vote conviction threshold. A verdict is expected December 17 around 6–7 p.m., while the impeachment court ordered analyst Maria Lourdes Tiquia to explain in writing her ₱3-billion bribery claim; Senator Lacson pushed to probe it.</p>",
           "sourceLinks": [
             {
               "label": "Rappler",
@@ -74,7 +74,7 @@
             }
           ],
           "diasporaImpact": "A mid-December conviction vote after the High Court ruling could change national leadership before the holidays.",
-          "headlineHref": "/interactive-timeline/index.html?date=2026-12-09&search=Supreme%20Court%20rejects%20Sara%20Duterte%20impeachment%20vote-threshold%20petition%3B%20verdict%20set%20December%2017",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-09&search=Supreme%20Court%20rejects%20Sara%20Duterte%20impeachment%20vote-threshold%20petition%3B%20verdict%20expected%20December%2017",
           "dynastyLinks": [
             {
               "label": "Duterte Dynasty",
@@ -129,7 +129,7 @@
           "categoryClass": "legal",
           "borderColor": "#1e3a5f",
           "headline": "Sandiganbayan orders arrest of Legarda, Leviste, and Cusi in ₱35.8B solar plunder case",
-          "descriptionHtml": "<p>Days after the Ombudsman filed plunder charges, the Sandiganbayan’s Fourth Division ordered the arrest without bail of Senator Loren Legarda, Rep. Leandro Leviste, and former energy secretary Alfonso Cusi December 9. A hold-departure order had been issued December 8, and the Bureau of Immigration said Legarda and her son were abroad while Cusi remained in the Philippines as extradition steps were discussed.</p>",
+          "descriptionHtml": "<p>Days after the Ombudsman filed plunder charges, the Sandiganbayan’s Fourth Division ordered the arrest without bail of Senator Loren Legarda, Rep. Leandro Leviste, and former energy secretary Alfonso Cusi December 9. A hold-departure order had been issued December 7, and the Bureau of Immigration said Legarda and her son were abroad while Cusi remained in the Philippines as extradition steps were discussed.</p>",
           "sourceLinks": [
             {
               "label": "Rappler",
@@ -203,6 +203,10 @@
           "headline": "Authorities arrest recruiters as families race to bring home Filipinos sent to Russia’s war",
           "descriptionHtml": "<p>Building on last week’s POW reports and Moscow extraction talks, the NBI and DMW announced arrests of recruiters December 9–10 over schemes that lured workers from Dubai into Russian military training. Manila and Moscow coordinated aid efforts, Ukraine raised concern over Filipino casualties, and families told reporters they are racing to repatriate relatives before new frontline deployments.</p>",
           "sourceLinks": [
+            {
+              "label": "Philippine Daily Inquirer",
+              "href": "https://newsinfo.inquirer.net/2354664/nbi-nabs-man-for-allegedly-recruiting-5-pinoys-for-russian-military"
+            },
             {
               "label": "Philippine Daily Inquirer",
               "href": "https://globalnation.inquirer.net/352179/3-recruiters-nabbed-over-scheme-to-deploy-ofws-to-russian-military"
