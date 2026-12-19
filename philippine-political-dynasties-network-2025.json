@@ -588,6 +588,11 @@
               "date": "2026-12-04",
               "title": "Sara Duterte takes the stand at impeachment trial; verdict tentatively December 17",
               "role": "primary_actor"
+            },
+            {
+              "date": "2026-12-17",
+              "title": "Senate convicts Sara Duterte on Article II, removes her as vice president (15–4–1)",
+              "role": "primary_actor"
             }
           ],
           "key_members": [
@@ -618,14 +623,17 @@
             },
             {
               "name": "Sara Duterte",
-              "position": "Vice President",
+              "position": "Former Vice President",
               "term_start": 2022,
-              "status": "impeachment_probable_cause_found_by_house_panel",
+              "term_end": 2026,
+              "status": "impeachment_convicted_removed_2026-12-17",
               "gender": "F",
               "wikipedia": "https://en.wikipedia.org/wiki/Sara_Duterte",
               "impeachment_date": "2025-02-05",
+              "impeachment_conviction_date": "2026-12-17",
+              "impeachment_verdict": "15 guilty, 4 not guilty, 1 abstention on Article II (Impeachment Case No. 004-2026)",
               "impeachment_votes": "215+ House members",
-              "supreme_court_ruling": "2025-07-25 - Ruled unconstitutional; blocked until February 6, 2026",
+              "supreme_court_ruling": "2025-07-25 - Ruled first complaint unconstitutional; second impeachment proceeded after January 15, 2026 bar window",
               "allegations": [
                 "Misuse of PHP 6.125 billion confidential and intelligence funds",
                 "Threats of violence against President Marcos, First Lady, House Speaker",
