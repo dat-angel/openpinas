@@ -35,7 +35,7 @@ jobs:
       deployments: read
     steps:
       - name: Checkout the deployed commit
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.event.deployment.sha || github.sha }}
 
