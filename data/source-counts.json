@@ -1,8 +1,8 @@
 {
-  "generated_date": "2026-12-12",
+  "generated_date": "2026-12-19",
   "generated_date_note": "Latest last_updated/lastUpdated date among scanned JSON files. Not a build timestamp.",
   "counting_rule": "Every external http(s) URL occurrence is counted. A URL repeated across files or within a file counts each time. Relative paths and OpenPinas/GitHub self-links are excluded.",
-  "total_links": 2461,
+  "total_links": 2531,
   "outlet_count": 170,
   "files_scanned": [
     "philippines-2026-timeline.json",
@@ -66,24 +66,25 @@
     "weekly-reviews/data/2026-11-21.json",
     "weekly-reviews/data/2026-11-28.json",
     "weekly-reviews/data/2026-12-05.json",
-    "weekly-reviews/data/2026-12-12.json"
+    "weekly-reviews/data/2026-12-12.json",
+    "weekly-reviews/data/2026-12-19.json"
   ],
   "chart": [
     {
       "name": "GMA",
-      "count": 446
+      "count": 462
     },
     {
       "name": "Philstar",
-      "count": 330
+      "count": 340
     },
     {
       "name": "Rappler",
-      "count": 318
+      "count": 336
     },
     {
       "name": "Inquirer",
-      "count": 200
+      "count": 202
     },
     {
       "name": "Wikipedia",
@@ -91,19 +92,19 @@
     },
     {
       "name": "ABS-CBN",
-      "count": 114
+      "count": 120
     },
     {
       "name": "PNA",
       "count": 110
     },
     {
-      "name": "Manila Bulletin",
-      "count": 71
+      "name": "BusinessWorld",
+      "count": 76
     },
     {
-      "name": "BusinessWorld",
-      "count": 58
+      "name": "Manila Bulletin",
+      "count": 71
     },
     {
       "name": "AP",
@@ -137,19 +138,19 @@
   "outlets": [
     {
       "name": "GMA",
-      "count": 446
+      "count": 462
     },
     {
       "name": "Philstar",
-      "count": 330
+      "count": 340
     },
     {
       "name": "Rappler",
-      "count": 318
+      "count": 336
     },
     {
       "name": "Inquirer",
-      "count": 200
+      "count": 202
     },
     {
       "name": "Wikipedia",
@@ -157,19 +158,19 @@
     },
     {
       "name": "ABS-CBN",
-      "count": 114
+      "count": 120
     },
     {
       "name": "PNA",
       "count": 110
     },
     {
-      "name": "Manila Bulletin",
-      "count": 71
+      "name": "BusinessWorld",
+      "count": 76
     },
     {
-      "name": "BusinessWorld",
-      "count": 58
+      "name": "Manila Bulletin",
+      "count": 71
     },
     {
       "name": "AP",

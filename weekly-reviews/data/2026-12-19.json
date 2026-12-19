@@ -1,0 +1,283 @@
+{
+  "version": 1,
+  "weekEnding": "2026-12-19",
+  "weekLabel": "December 13 – December 19, 2026",
+  "title": "OpenPinas: Weekly News Review",
+  "lastUpdated": "December 19, 2026",
+  "stats": [
+    {
+      "number": "7",
+      "label": "Stories"
+    }
+  ],
+  "eventSections": [
+    {
+      "title": "Political",
+      "articles": [
+        {
+          "timeDatetime": "2026-12-17",
+          "timeDisplay": "December 17, 2026",
+          "category": "Political",
+          "categoryClass": "political",
+          "borderColor": "#3a0ca3",
+          "headline": "Senate convicts Sara Duterte on impeachment Article II; VP removed and barred from office",
+          "descriptionHtml": "<p>After last week’s Supreme Court upheld the 14-vote threshold, 15 senator-judges convicted Vice President Sara Duterte December 17 on Article II (15 guilty, 4 acquit, 1 abstain), removing her and permanently barring her from office—the first vice president ousted and only the second impeached official convicted since Corona (2012). She accepted the verdict December 18 without urging protests; President Marcos will nominate a successor vice president.</p>",
+          "sourceLinks": [
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/the-nation/2026/12/17/802076/senate-convicts-vp-duterte-for-hiding-wealth-ends-her-2028-presidential-bid/"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/topstories/nation/1012946/senate-reaches-14-votes-to-convict-sara-duterte/story/"
+            },
+            {
+              "label": "Philippine Daily Inquirer",
+              "href": "https://www.inquirer.net/499206/live-updates-sara-duterte-impeachment-verdict-dec-17-2026/"
+            },
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/sara-duterte-accepts-impeachment-conviction/"
+            }
+          ],
+          "diasporaImpact": "A mid-holiday leadership vacancy could reshape the 2028 presidential field diaspora voters watch from abroad.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-17&search=Senate%20convicts%20Sara%20Duterte%20on%20impeachment%20Article%20II%3B%20VP%20removed%20and%20barred%20from%20office",
+          "dynastyLinks": [
+            {
+              "label": "Duterte Dynasty",
+              "href": "/dynasties-network-visualization.html#dynasty-DUTERTE_FAMILY"
+            }
+          ]
+        },
+        {
+          "timeDatetime": "2026-12-15",
+          "timeDisplay": "December 15, 2026",
+          "category": "Political",
+          "categoryClass": "political",
+          "borderColor": "#3a0ca3",
+          "headline": "Bicam approves ₱7.2T 2027 budget; watchdogs walked out over medical-assistance hike",
+          "descriptionHtml": "<p>Building on last week’s bicam opening, conferees approved the reconciled ₱7.2-trillion 2027 budget December 15 after three days, with DPWH at ₱649.06 billion and PhilHealth at ₱77.34 billion. Budget watchdogs walked out December 14 after the Medical Assistance Program rose to ₱40.37 billion, nearly double the National Expenditure Program figure; ratification had not happened as of December 19, though Senator Ejercito said he hoped for December 23.</p>",
+          "sourceLinks": [
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/2027-budget-bicam-approved/"
+            },
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/budget-watchdogs-bicam-walkout/"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/top-stories/2026/12/15/801372/p7-2-trillion-budget-ready-for-ratification/"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/top-stories/2026/12/15/801091/watchdogs-walk-out-of-bicam-over-medical-assistance-budget-reversal/"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/topstories/nation/1013136/jv-ejercito-sees-confirmation-of-next-vp-ratification-of-budget-on-dec-23/story/"
+            }
+          ],
+          "diasporaImpact": "Unratified health and infrastructure line items still shape what families at home receive in 2027.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-15&search=Bicam%20approves%20%E2%82%B17.2T%202027%20budget%3B%20watchdogs%20walked%20out%20over%20medical-assistance%20hike"
+        }
+      ]
+    },
+    {
+      "title": "Economic",
+      "articles": [
+        {
+          "timeDatetime": "2026-12-17",
+          "timeDisplay": "December 17, 2026",
+          "category": "Economic",
+          "categoryClass": "economic",
+          "borderColor": "#3a0ca3",
+          "headline": "BSP raises key rate to 5.75% as Noche Buena prices climb and peso stays weak",
+          "descriptionHtml": "<p>After last week’s record peso moves and fuel hikes, Bangko Sentral raised its policy rate 25 basis points to 5.75% December 17—the fifth straight hike and 150 bps total in 2026—while November inflation stayed at 7.4% and core at 5.4%. DTI’s guide showed 153 of 250 Noche Buena items (61.2%) cost more, and the peso closed at ₱64.17 December 17 near the month’s record lows.</p>",
+          "sourceLinks": [
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/business/bangko-sentral-pilipinas-monetary-policy-interest-rates-december-2026/"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/top-stories/2026/12/17/802043/bsp-hikes-rates-amid-inflation-fight/"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/money/economy/1012965/bsp-tightens-policy-for-5th-straight-meeting/story/"
+            },
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/business/noche-buena-guide-dti-2026/"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/top-stories/2026/12/17/802039/bsp-90-of-peso-depreciation-is-due-to-dollars-strength/"
+            }
+          ],
+          "diasporaImpact": "Higher borrowing costs and pricier holiday baskets shrink how far remittances stretch for families at home.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-17&search=BSP%20raises%20key%20rate%20to%205.75%25%20as%20Noche%20Buena%20prices%20climb%20and%20peso%20stays%20weak"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "articles": [
+        {
+          "timeDatetime": "2026-12-18",
+          "timeDisplay": "December 18, 2026",
+          "category": "Legal",
+          "categoryClass": "legal",
+          "borderColor": "#1e3a5f",
+          "headline": "Jinggoy Estrada denied bail in ₱573M plunder case; Gardiola surrenders on flood graft charges",
+          "descriptionHtml": "<p>After Gardiola’s arrest warrants last week, party-list Rep. Edwin Gardiola surrendered December 14 over alleged ₱186 million Baliwag flood projects. December 18 the Sandiganbayan denied Senator Jinggoy Estrada bail in a separate ₱573 million plunder case, citing strong evidence of guilt while granting bail to three co-accused—a bail denial, not a conviction.</p>",
+          "sourceLinks": [
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/sandiganbayan-denies-jinggoy-estrada-bail-petition-plunder-case/"
+            },
+            {
+              "label": "Philippine Star",
+              "href": "https://www.philstar.com/headlines/2026/12/18/2577702/jinggoy-estrada-denied-bail-p573-m-plunder-case"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/topstories/nation/1013075/sandiganbayan-denies-jinggoy-estrada-s-bail-petition-in-p573-m-plunder-case/story/"
+            },
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/philippines/edwin-gardiola-surrenders-authorities-arrest-graft-malversation-flood-control/"
+            },
+            {
+              "label": "Philippine Star",
+              "href": "https://www.philstar.com/headlines/2026/12/14/2576815/edwin-gardiola-surrenders-over-malversation-graft-charges"
+            }
+          ],
+          "diasporaImpact": "Flood-control graft cases test whether disaster funds actually protect the communities overseas workers’ families live in.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-18&search=Jinggoy%20Estrada%20denied%20bail%20in%20%E2%82%B1573M%20plunder%20case%3B%20Gardiola%20surrenders%20on%20flood%20graft%20charges"
+        }
+      ]
+    },
+    {
+      "title": "Natural Disasters",
+      "articles": [
+        {
+          "timeDatetime": "2026-12-14",
+          "timeDisplay": "December 14, 2026",
+          "category": "Natural Disasters",
+          "categoryClass": "disaster",
+          "borderColor": "#d00000",
+          "headline": "El Niño farm damage nears ₱11B as DA eyes record rice imports; Kanlaon erupts",
+          "descriptionHtml": "<p>Kanlaon had a moderately explosive eruption December 13 with ashfall reported in 24 barangays while Alert Level 2 held. A December 14 DA bulletin put El Niño-related farm damage at ₱10.92 billion affecting about 353,857 farmers and fisherfolk, and officials said 2026 rice imports could reach a record 6.1 million metric tons to buffer against El Niño.</p>",
+          "sourceLinks": [
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/economy/2026/12/15/801390/el-nino-farm-damage-estimate-nears-p11b/"
+            },
+            {
+              "label": "Philippine Star",
+              "href": "https://www.philstar.com/business/2026/12/18/2577503/philippines-rice-imports-reach-record-high-61-million-tons"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/money/economy/1013041/ph-rice-imports-may-hit-6-1m-tons-amid-el-ni-o-da/story/"
+            },
+            {
+              "label": "Philippine Star",
+              "href": "https://www.philstar.com/nation/2026/12/14/2576626/ashfall-sulfurodorhit24-barangays-near-kanlaon"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/the-nation/2026/12/16/801531/philsa-detects-elevated-so2-levels-over-four-areas-after-kanlaon-eruption/"
+            }
+          ],
+          "diasporaImpact": "Drought damage and volcanic ashfall raise the odds relatives at home face higher rice prices and farm income shocks.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-14&search=El%20Ni%C3%B1o%20farm%20damage%20nears%20%E2%82%B111B%20as%20DA%20eyes%20record%20rice%20imports%3B%20Kanlaon%20erupts"
+        }
+      ]
+    },
+    {
+      "title": "OFW/Diaspora",
+      "articles": [
+        {
+          "timeDatetime": "2026-12-19",
+          "timeDisplay": "December 19, 2026",
+          "category": "OFW/Diaspora",
+          "categoryClass": "ofw",
+          "borderColor": "#0b6e4f",
+          "headline": "301 Filipinos repatriated from Saudi Arabia amid Houthi attacks; Moscow recruitment probe widens",
+          "descriptionHtml": "<p>Building on last week’s Russia recruiter arrests, 301 Filipinos (297 OFWs plus four dependents) arrived December 19 on DMW charter flights after cancellations tied to Middle East tensions, with DMW reporting no Filipino casualties in Riyadh attacks December 17. Manila gave Russia a list of alleged Filipino recruits December 15, and DMW tagged two Manila-based individuals in an illegal recruitment scheme December 17.</p>",
+          "sourceLinks": [
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/pinoyabroad/dispatch/1013115/over-300-filipinos-return-from-saudi-arabia-amid-middle-east-tensions/story/"
+            },
+            {
+              "label": "ABS-CBN News",
+              "href": "https://www.abs-cbn.com/news/nation/2026/12/19/301-filipinos-return-from-saudi-arabia-in-time-for-christmas-0757"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/pinoyabroad/dispatch/1012908/no-filipino-casualties-reported-so-far-in-riyadh-attacks-dmw/story/"
+            },
+            {
+              "label": "GMA News",
+              "href": "https://www.gmanetwork.com/news/pinoyabroad/dispatch/1012713/ph-gives-russia-list-of-names-of-alleged-filipino-recruits/story/"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/the-nation/2026/12/17/802068/dmw-tags-2-in-illegal-recruitment-scheme-to-russia/"
+            }
+          ],
+          "diasporaImpact": "Gulf flight disruptions and Russia recruitment routes remain live risks for diaspora workers chasing overseas jobs.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-19&search=301%20Filipinos%20repatriated%20from%20Saudi%20Arabia%20amid%20Houthi%20attacks%3B%20Moscow%20recruitment%20probe%20widens"
+        }
+      ]
+    },
+    {
+      "title": "International Relations",
+      "articles": [
+        {
+          "timeDatetime": "2026-12-18",
+          "timeDisplay": "December 18, 2026",
+          "category": "International Relations",
+          "categoryClass": "international",
+          "borderColor": "#0d7377",
+          "headline": "US Pax Silica architect Helberg resigns before Clark deal; House clash on AIDA bill",
+          "descriptionHtml": "<p>US Under Secretary Jacob Helberg, who brought the Philippines into Pax Silica, will leave January 5 with no bilateral deal signed to finalize the planned 1,620-hectare AI hub in New Clark City. House joint committees held a first hearing December 15 on HB 11758 as authors moved to strip Pax Silica references, and an Aeta elder told Congress December 15 of ancestral-land displacement fears.</p>",
+          "sourceLinks": [
+            {
+              "label": "Philippine Star",
+              "href": "https://www.philstar.com/headlines/2026/12/18/2577662/us-state-department-official-behind-pax-silica-step-down-jan-5"
+            },
+            {
+              "label": "BusinessWorld",
+              "href": "https://bworldonline.com/top-stories/2026/12/18/802174/us-envoy-behind-pax-silica-resigns/"
+            },
+            {
+              "label": "ABS-CBN News",
+              "href": "https://www.abs-cbn.com/news/business/2026/12/18/us-state-official-says-proudest-of-pax-silica-as-he-quits-post-1150"
+            },
+            {
+              "label": "ABS-CBN News",
+              "href": "https://www.abs-cbn.com/news/nation/2026/12/15/lawmakers-clash-over-proposed-new-clark-city-zone-links-to-pax-silica-1804"
+            },
+            {
+              "label": "Rappler",
+              "href": "https://www.rappler.com/business/aeta-elder-nelson-de-guzman-pax-silica-bill/"
+            }
+          ],
+          "diasporaImpact": "Unfinished US tech-security plans and land-use fights at New Clark City affect investment and jobs diaspora families track at home.",
+          "headlineHref": "/interactive-timeline/index.html?date=2026-12-18&search=US%20Pax%20Silica%20architect%20Helberg%20resigns%20before%20Clark%20deal%3B%20House%20clash%20on%20AIDA%20bill"
+        }
+      ]
+    }
+  ],
+  "prevWeekEnding": "2026-12-12"
+}
