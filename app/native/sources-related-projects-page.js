@@ -131,12 +131,16 @@ const HEADLINE_NUMBERS = [
     },
   },
   {
-    claim: "71 dynasties tracked",
-    note: "Counted from the published dynasty file (71 nodes). The homepage still says “50+”.",
+    claim: "71 dynasties in dataset",
+    note: "Counted from philippine-political-dynasties-network-2025.json nodes. The homepage derives this count at build time.",
   },
   {
-    claim: "450+ members tracked",
-    note: "Unsourced, under review. The published file has 148 key members.",
+    claim: "148 key members named",
+    note: "Sum of key_members arrays in the dynasty file. The homepage derives this count at build time.",
+  },
+  {
+    claim: "63 named areas in dataset",
+    note: "Unique labels across primary_regions and geographic_coordinates on dynasty nodes (provinces, cities, and other places — not all are provinces, and naming does not mean control).",
   },
   {
     claim: "80% of provincial board seats dynastic",
@@ -493,8 +497,8 @@ export default function SourcesRelatedProjectsPage() {
             cite no sources. Elite schools is labeled placeholder data.
           </li>
           <li>
-            Homepage/README “450+ members” and “50+ dynasties” do not match the file (148
-            members, 71 dynasties).
+            Homepage and README dynasty headline numbers are derived from{" "}
+            <code>philippine-political-dynasties-network-2025.json</code> at build time.
           </li>
           <li>
             Several <code>national_statistics_2025</code> fields are 2019 Ateneo figures or are

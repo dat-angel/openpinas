@@ -39,7 +39,7 @@ This skill maintains data for the Philippine Political Dynasties visualization p
 - **Location**: `$OPENPINAS_ROOT/philippines-2025-timeline.json` and `$OPENPINAS_ROOT/philippines-2026-timeline.json`
 
 **Dynasty Data:** `philippine-political-dynasties-network-2025.json`
-- 50+ political dynasties
+- 71 political dynasties in the published network dataset (148 key members named)
 - Relationships (alliances, rivalries, marriages)
 - Geographic control by province
 - 2025 rumors/headlines with sources
