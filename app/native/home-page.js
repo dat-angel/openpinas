@@ -3,6 +3,7 @@ import { getWeekChanges } from "@/app/lib/week-changes";
 import { getNowDeveloping } from "@/lib/get-now-developing";
 import { getFeaturedSpecialReport } from "@/lib/get-special-report";
 import { FEATURED_VISUAL_IDS, getVisualizationsByIds } from "@/app/lib/visualizations";
+import { getHomepageStatsRow } from "@/app/lib/dynasty-headline-stats";
 
 const DESK_LINKS = [
   {
@@ -35,13 +36,6 @@ const DESK_LINKS = [
   },
 ];
 
-const STATS = [
-  { number: "50+", label: "Dynasties Tracked" },
-  { number: "450+", label: "Members Tracked" },
-  { number: "71", label: "Provinces Controlled" },
-  { number: "67%", label: "Congressional Seats" },
-];
-
 const edgePad = "clamp(20px, 5vw, 64px)";
 
 // Design tokens
@@ -69,6 +63,7 @@ export default function HomePageNative() {
   const visualStack = getVisualizationsByIds(FEATURED_VISUAL_IDS);
   const featured = getFeaturedSpecialReport();
   const weekChanges = /^\d{4}-\d{2}-\d{2}$/.test(updated) ? getWeekChanges(updated) : null;
+  const stats = getHomepageStatsRow();
 
   return (
     <main style={{ minHeight: "100vh", margin: 0, fontFamily: T.font, color: T.ink, background: T.bg }}>
@@ -219,12 +214,12 @@ export default function HomePageNative() {
           gridTemplateColumns: "repeat(auto-fit, minmax(130px, 1fr))",
         }}
       >
-        {STATS.map((s, i) => (
+        {stats.map((s, i) => (
           <div
             key={s.label}
             style={{
               padding: "28px 24px",
-              borderRight: i < STATS.length - 1 ? `1px solid ${T.subtle}` : "none",
+              borderRight: i < stats.length - 1 ? `1px solid ${T.subtle}` : "none",
             }}
           >
             <p style={{ margin: 0, fontSize: "clamp(28px, 4vw, 40px)", fontWeight: 800, letterSpacing: "-0.03em", color: T.ink }}>{s.number}</p>
