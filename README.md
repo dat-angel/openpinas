@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
 
-Open data platform tracking Philippine political power structures, business connections, and major events. Interactive visualizations showing how political families maintain control across 71 provinces.
+Open data platform tracking Philippine political power structures, business connections, and major events. Interactive visualizations mapping dynasty networks and the geographic labels in the published dataset.
 
 **Live site:** [openpinas.dev](https://openpinas.dev)
 
@@ -31,7 +31,7 @@ This project is being migrated from standalone HTML files to a **Next.js (JavaSc
 - **Weekly News Digests** — Significant events organized by category
 - **Interactive Network Map** — Dynasty relationships and geographic control
 - **Timeline** — Chronological view of major events with dynasty connections
-- **Datasets** — 50+ dynasties, 450+ members, 71 provinces tracked
+- **Datasets** — 71 dynasties, 148 key members, 63 named areas in the published dynasty file
 
 ## Quick Start
 
@@ -70,12 +70,13 @@ Open [http://localhost:3000/](http://localhost:3000/) in your browser.
 - `DEPLOYMENT.md` — Vercel + GitHub Pages
 - `AUTOMATION.md` — News pipeline
 
-## Key Stats (2025)
+## Key Stats (dataset + sourced national figures)
 
-- 50+ dynasties tracked
-- 450+ members tracked
-- 71 of 82 provinces (86.6%) controlled by dynasties
-- 67% of congressional seats held by dynastic families
+- 71 dynasties in `philippine-political-dynasties-network-2025.json`
+- 148 key members named in that file
+- 63 unique geographic labels on dynasty nodes (provinces, cities, and other places)
+- 67% of House seats held by fat dynasties (2019 Ateneo study, via [Rappler](https://www.rappler.com/philippines/240037-study-local-posts-occupied-by-political-dynasties/))
+- At least 71 of 82 provincial governments from dynasties (Dec 2024 [PCIJ](https://pcij.org/2024/12/08/governors-political-dynasties-philippines-provinces-elections/) — predates May 2025 election)
 - Longest-running: Ortega family (157 years, La Union)
 
 ## Features
