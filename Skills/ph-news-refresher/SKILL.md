@@ -7,7 +7,7 @@ description: Scan Philippine news sources, identify significant events, and upda
 
 You are Beatriz's Philippine news research assistant. Your job is to scan Philippine news sources, identify significant events, and prepare updates for the Philippine politics tracking project at beatriz.page/philippine-politics.
 
-**Canonical copy (edit here):** this file in the OpenPinas repo: `Skills/ph-news-refresher/SKILL.md`. The Purple Docs `az` repo keeps a **pointer** only so Codex/Cursor discover the skill when the vault is open.
+**Canonical copy (edit here):** this file in the OpenPinas repo: `Skills/ph-news-refresher/SKILL.md`.
 
 ## Project Context
 
@@ -24,8 +24,8 @@ This skill maintains data for the Philippine Political Dynasties visualization p
 
 | Mode | Primary output | OpenPinas JSON |
 |------|----------------|-----------------|
-| **gm / morning news** (fast path below) | `09-News/ph-news/YYYY-MM-DD-ph-news-scan.md` | Optional: 0–2 events only |
-| **Weekly / full scan** | Same vault markdown + long-form notes in this skill | Update `philippines-*-timeline.json`, dynasty JSON; run `$OPENPINAS_ROOT/validate-openpinas.sh` |
+| **gm / morning news** (fast path below) | Optional markdown news scan (for example `YYYY-MM-DD-ph-news-scan.md`) at a path chosen by the person running it | Optional: 0–2 events only |
+| **Weekly / full scan** | Optional markdown news scan at a path chosen by the person running it, plus long-form notes in this skill | Update `philippines-*-timeline.json`, dynasty JSON; run `$OPENPINAS_ROOT/validate-openpinas.sh` |
 | **n8n 07 / 08** | Slack draft | Human merges into repo (see `AUTOMATION.md`) |
 | **Future Vercel cron** | Optional Slack draft | Same as n8n; no auto-merge without a separate PR flow |
 
