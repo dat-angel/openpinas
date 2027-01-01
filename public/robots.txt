@@ -40,4 +40,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://openpinas.dev/sitemap.xml
+Sitemap: https://www.openpinas.dev/sitemap.xml

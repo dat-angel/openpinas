@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
 const BASE = (
-  process.env.OPENPINAS_CANONICAL_URL || "https://openpinas.dev"
+  process.env.OPENPINAS_CANONICAL_URL || "https://www.openpinas.dev"
 ).replace(/\/$/, "");
 
 const dynasty = JSON.parse(

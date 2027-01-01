@@ -11,9 +11,9 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
 
-/** @see DEPLOYMENT.md — canonical live URL */
+/** Production host (apex redirects to www on Vercel). */
 const CANONICAL_BASE = (
-  process.env.OPENPINAS_CANONICAL_URL || "https://openpinas.dev"
+  process.env.OPENPINAS_CANONICAL_URL || "https://www.openpinas.dev"
 ).replace(/\/$/, "");
 
 const IGNORE_DIRS = new Set([

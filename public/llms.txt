@@ -6,30 +6,30 @@ Code and visualizations are licensed under the [MIT License](https://github.com/
 
 ## Open data (JSON on the live site)
 
-- [Philippine political dynasties network](https://openpinas.dev/philippine-political-dynasties-network-2025.json): 71 dynasties, relationships, and geographic labels
-- [Philippines 2026 timeline](https://openpinas.dev/dynasty-map/philippines-2026-timeline.json): major dated events for map and timeline tools
-- [Business connections](https://openpinas.dev/business-connections-2025.json): business–political links
-- [POGO / corruption cases](https://openpinas.dev/pogo-corruption-cases-2025.json): case index for the corruption tracker
-- [Regional analysis data](https://openpinas.dev/regional-data.json): province-level aggregates
-- [Elite schools influence](https://openpinas.dev/elite-schools-influence-2025.json)
-- [Startup ecosystem](https://openpinas.dev/philippine-startup-ecosystem-2025.json)
-- [PHP/USD daily rates (2026)](https://openpinas.dev/data/php-usd-daily-2026.json): Bangko Sentral reference rates
-- [PHP/USD weekly (2025)](https://openpinas.dev/data/php-usd-weekly-2025.json)
-- [Airport passenger summary](https://openpinas.dev/data/airport-passenger-summary.json)
+- [Philippine political dynasties network](https://www.openpinas.dev/philippine-political-dynasties-network-2025.json): 71 dynasties, relationships, and geographic labels
+- [Philippines 2026 timeline](https://www.openpinas.dev/dynasty-map/philippines-2026-timeline.json): major dated events for map and timeline tools
+- [Business connections](https://www.openpinas.dev/business-connections-2025.json): business–political links
+- [POGO / corruption cases](https://www.openpinas.dev/pogo-corruption-cases-2025.json): case index for the corruption tracker
+- [Regional analysis data](https://www.openpinas.dev/regional-data.json): province-level aggregates
+- [Elite schools influence](https://www.openpinas.dev/elite-schools-influence-2025.json)
+- [Startup ecosystem](https://www.openpinas.dev/philippine-startup-ecosystem-2025.json)
+- [PHP/USD daily rates (2026)](https://www.openpinas.dev/data/php-usd-daily-2026.json): Bangko Sentral reference rates
+- [PHP/USD weekly (2025)](https://www.openpinas.dev/data/php-usd-weekly-2025.json)
+- [Airport passenger summary](https://www.openpinas.dev/data/airport-passenger-summary.json)
 
 Stable raw JSON mirrors on GitHub Pages: `https://dat-angel.github.io/openpinas/<filename>.json` (see [API.md](https://github.com/dat-angel/openpinas/blob/main/API.md)).
 
 ## Key pages
 
-- [Home](https://openpinas.dev/)
-- [Dynasties index](https://openpinas.dev/dynasties/index.html)
-- [Dynasty network map](https://openpinas.dev/dynasties-network-visualization.html)
-- [Interactive timeline](https://openpinas.dev/interactive-timeline/index.html)
-- [Weekly reviews](https://openpinas.dev/weekly-reviews/index.html)
-- [Corruption tracker](https://openpinas.dev/corruption-tracker/index.html)
-- [PHP/USD tracker (2026)](https://openpinas.dev/php-usd-tracker-2026.html)
-- [When to go (Manila / travel)](https://openpinas.dev/when-to-go-manila.html)
-- [Sources & related projects](https://openpinas.dev/sources-and-related-projects.html)
+- [Home](https://www.openpinas.dev/)
+- [Dynasties index](https://www.openpinas.dev/dynasties/index.html)
+- [Dynasty network map](https://www.openpinas.dev/dynasties-network-visualization.html)
+- [Interactive timeline](https://www.openpinas.dev/interactive-timeline/index.html)
+- [Weekly reviews](https://www.openpinas.dev/weekly-reviews/index.html)
+- [Corruption tracker](https://www.openpinas.dev/corruption-tracker/index.html)
+- [PHP/USD tracker (2026)](https://www.openpinas.dev/php-usd-tracker-2026.html)
+- [When to go (Manila / travel)](https://www.openpinas.dev/when-to-go-manila.html)
+- [Sources & related projects](https://www.openpinas.dev/sources-and-related-projects.html)
 
 ## Source code
 
@@ -37,11 +37,11 @@ Stable raw JSON mirrors on GitHub Pages: `https://dat-angel.github.io/openpinas/
 
 ## Optional
 
-- [Extended context for LLMs](https://openpinas.dev/llms-full.txt): dynasty list and latest weekly-review headlines
-- [Business connections visualization](https://openpinas.dev/business-connections-network-visualization.html)
-- [Elite schools visualization](https://openpinas.dev/elite-schools-influence-visualization.html)
-- [Regional visualization](https://openpinas.dev/regional-visualization.html)
-- [Startup ecosystem visualization](https://openpinas.dev/startup-ecosystem-visualization.html)
-- [Impeachment theme (Sara Duterte trial)](https://openpinas.dev/themes/impeachment.html)
-- [Monthly reviews (pilot)](https://openpinas.dev/monthly-reviews/index.html)
-- [Sitemap](https://openpinas.dev/sitemap.xml)
+- [Extended context for LLMs](https://www.openpinas.dev/llms-full.txt): dynasty list and latest weekly-review headlines
+- [Business connections visualization](https://www.openpinas.dev/business-connections-network-visualization.html)
+- [Elite schools visualization](https://www.openpinas.dev/elite-schools-influence-visualization.html)
+- [Regional visualization](https://www.openpinas.dev/regional-visualization.html)
+- [Startup ecosystem visualization](https://www.openpinas.dev/startup-ecosystem-visualization.html)
+- [Impeachment theme (Sara Duterte trial)](https://www.openpinas.dev/themes/impeachment.html)
+- [Monthly reviews (pilot)](https://www.openpinas.dev/monthly-reviews/index.html)
+- [Sitemap](https://www.openpinas.dev/sitemap.xml)

@@ -1,6 +1,6 @@
 # OpenPinas (full context)
 
-> Extended machine-readable summary. Canonical site: https://openpinas.dev. Source repo: https://github.com/dat-angel/openpinas
+> Extended machine-readable summary. Canonical site: https://www.openpinas.dev. Source repo: https://github.com/dat-angel/openpinas
 
 ## Dynasty dataset (71 families)
 
