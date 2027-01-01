@@ -15,6 +15,8 @@
     "start": "next start",
     "lint": "next lint",
     "validate": "node scripts/validate-openpinas.mjs",
+    "generate:sitemap": "node scripts/generate-sitemap.mjs",
+    "generate:llms-full": "node scripts/generate-llms-full.mjs",
     "check:preview": "node scripts/check-preview.mjs",
     "import:weekly-json": "node scripts/import-weekly-html-to-json.mjs",
     "fetch:php-usd": "python3 scripts/fetch-php-usd-bsp-daily.py"
