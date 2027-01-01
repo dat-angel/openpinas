@@ -1,0 +1,104 @@
+# OpenPinas (full context)
+
+> Extended machine-readable summary. Canonical site: https://openpinas.dev. Source repo: https://github.com/dat-angel/openpinas
+
+## Dynasty dataset (71 families)
+
+Version 4.0, last updated 2026-12-12. 148 key members tracked in the published graph.
+
+- **Alonto-Adiong Dynasty** (`ALONTO_ADIONG`): 3 named members
+- **Alvarez Dynasty** (`ALVAREZ_FAMILY`): 2 named members
+- **Alvarez Dynasty (Negros Occidental)** (`ALVAREZ_NEGROS`): 1 named members
+- **Ampatuan Dynasty** (`AMPATUAN_FAMILY`): 3 named members
+- **Andaya Dynasty (Bicol)** (`ANDAYA_BICOL`): 2 named members
+- **Angara Dynasty (Aurora)** (`ANGARA_AURORA`): 2 named members
+- **Aquino Dynasty** (`AQUINO_FAMILY`): 2 named members
+- **Belmonte Dynasty (Quezon City)** (`BELMONTE_QUEZON_CITY`): 2 named members
+- **Benitez Dynasty (Negros Occidental)** (`BENITEZ_NEGROS`): 1 named members
+- **Bichara Dynasty (Albay)** (`BICHARA_ALBAY`): 1 named members
+- **Binay Dynasty** (`BINAY_FAMILY`): 3 named members
+- **Cadiz Political Network** (`CADIZ_FAMILY`): 1 named members
+- **Cayetano Dynasty (Taguig)** (`CAYETANO_TAGUIG`): 3 named members
+- **Chatto Dynasty (Bohol)** (`CHATTO_BOHOL`): 1 named members
+- **Cojuangco Dynasty (Tarlac)** (`COJUANGCO_TARLAC`): 1 named members
+- **Defensor Dynasty (Iloilo)** (`DEFENSOR_ILOILO`): 2 named members
+- **Dela Rosa Dynasty (Davao del Norte)** (`DELA_ROSA_DAVAO_DEL_NORTE`): 1 named members
+- **Dimaporo Dynasty** (`DIMAPORO_FAMILY`): 4 named members
+- **Duterte Dynasty** (`DUTERTE_FAMILY`): 4 named members
+- **Dy Dynasty** (`DY_FAMILY`): 2 named members
+- **Enrile Dynasty (Cagayan)** (`ENRILE_CAGAYAN`): 2 named members
+- **Escudero Dynasty** (`ESCUDERO_FAMILY`): 2 named members
+- **Escudero Dynasty (Sorsogon)** (`ESCUDERO_SORSOGON`): 2 named members
+- **Espino Dynasty (Pangasinan)** (`ESPINO_PANGASINAN`): 2 named members
+- **Estrada Dynasty** (`ESTRADA_FAMILY`): 3 named members
+- **Eusebio Dynasty (Pasig)** (`EUSEBIO_PASIG`): 1 named members
+- **Fernando Dynasty (Bulacan)** (`FERNANDO_BULACAN`): 1 named members
+- **Florendo Dynasty (Davao del Norte)** (`FLORENDO_DAVAO_DEL_NORTE`): 1 named members
+- **Garcia Dynasty (Cebu)** (`GARCIA_CEBU`): 3 named members
+- **Gatchalian Dynasty (Valenzuela)** (`GATCHALIAN_VALENZUELA`): 2 named members
+- **Gordon Dynasty (Olongapo)** (`GORDON_OLONGAPO`): 2 named members
+- **Hataman-Salliman Dynasty** (`HATAMAN_SALLIMAN`): 2 named members
+- **Jalosjos Dynasty (Zamboanga del Norte)** (`JALOSJOS_ZAMBOANGA`): 2 named members
+- **Kho Dynasty** (`KHO_FAMILY`): 5 named members
+- **Lacson Dynasty (Negros Occidental)** (`LACSON_NEGROS`): 2 named members
+- **Lacson Political Network** (`LACSON_FAMILY`): 1 named members
+- **Ledesma Dynasty (Negros Occidental)** (`LEDESMA_NEGROS`): 1 named members
+- **Lobregat Dynasty (Zamboanga)** (`LOBREGAT_ZAMBOANGA`): 2 named members
+- **López Dynasty (Iloilo)** (`LOPEZ_ILOILO`): 2 named members
+- **Mangudadatu Dynasty** (`MANGUDADATU_FAMILY`): 2 named members
+- **Marañon Dynasty (Negros Occidental)** (`MARAÑON_NEGROS`): 2 named members
+- **Marcos-Romualdez Dynasty** (`MARCOS_ROMUALDEZ`): 5 named members
+- **Miraflores Dynasty** (`MIRAFLORES_FAMILY`): 1 named members
+- **Montilla Dynasty (Negros Occidental)** (`MONTILLA_NEGROS`): 2 named members
+- **Ocampo Dynasty (Caloocan)** (`OCAMPO_CALOOCAN`): 1 named members
+- **Ortega Dynasty** (`ORTEGA_FAMILY`): 1 named members
+- **Osmeña Dynasty** (`OSMENA_FAMILY`): 2 named members
+- **Pacquiao Dynasty** (`PACQUIAO_FAMILY`): 4 named members
+- **Panlilio Dynasty (Pampanga)** (`PANLILIO_PAMPANGA`): 1 named members
+- **Pimentel Dynasty (Surigao del Norte)** (`PIMENTEL_SURIGAO`): 2 named members
+- **Piñol Dynasty (Cotabato)** (`PIÑOL_COTABATO`): 1 named members
+- **Remulla Dynasty** (`REMULLA_FAMILY`): 3 named members
+- **Revilla-Tolentino Dynasty** (`REVILLA_TOLENTINO`): 5 named members
+- **Romualdez Dynasty** (`ROMUALDEZ_FAMILY`): 3 named members
+- **Roxas Dynasty (Capiz)** (`ROXAS_CAPIZ`): 1 named members
+- **Sali Dynasty** (`SALI_FAMILY`): 1 named members
+- **Santos-Recto Family** (`VILMA_SANTOS_RECTO`): 3 named members
+- **Singson Dynasty** (`SINGSON_FAMILY`): 4 named members
+- **Sotto Dynasty (Pasig)** (`SOTTO_PASIG`): 2 named members
+- **Tan Dynasty** (`TAN_FAMILY`): 2 named members
+- **Treñas Dynasty (Iloilo City)** (`TREÑAS_ILOILO`): 1 named members
+- **Tulfo Dynasty** (`TULFO_FAMILY`): 3 named members
+- **Valdez Dynasty (Mandaluyong)** (`VALDEZ_MANDALUYONG`): 2 named members
+- **Villafuerte Dynasty (Bicol)** (`VILLAFUERTE_BICOL`): 2 named members
+- **Villar Dynasty** (`VILLAR_FAMILY`): 4 named members
+- **Yap Dynasty (Bohol)** (`YAP_BOHOL`): 1 named members
+- **Yap Dynasty (Tarlac)** (`YAP_TARLAC`): 1 named members
+- **Ynares Dynasty** (`YNARES_FAMILY`): 2 named members
+- **Yu Dynasty (Zamboanga del Sur)** (`YU_ZAMBOANGA`): 2 named members
+- **Zamora Dynasty (San Juan)** (`ZAMORA_SAN_JUAN`): 2 named members
+- **Zayco Dynasty (Negros Occidental)** (`ZAYCO_NEGROS`): 1 named members
+
+## Latest weekly review (December 20 – December 26, 2026)
+
+### Political
+- **Congress ratifies ₱7.2-trillion 2027 national budget; brief reenacted budget likely** (December 23, 2026)
+  After last week’s bicam win, the House and Senate ratified the ₱7.2-trillion 2027 budget on December 23 over People’s Budget Coalition protests over ₱183 billion in aid and “soft pork,” including ₱4.9 billion for Rep. Sandro Marcos’s district engineering office. Executive Secretary Ralph Recto said President Marcos may sign by year-end or January 4, leaving a possible three- to four-day reenacted …
+- **Congress confirms Tito Sotto as 16th vice president after Sara Duterte ouster** (December 24, 2026)
+  After Sara Duterte’s December 17 conviction, President Marcos nominated Senate President Pro Tempore Vicente “Tito” Sotto III on December 21; Congress confirmed him on December 23 and Senior Associate Justice Marvic Leonen swore him in on December 24 as the 16th vice president through June 30, 2028. Sotto said he would act as an “all-around troubleshooter,” not as a fixed Cabinet secretary. Why it…
+
+### Economic
+- **Marcos halts LPG and kerosene excise taxes as fuel hikes loom and November deficit widens to ₱198B** (December 24, 2026)
+  On December 24 President Marcos suspended excise taxes on select LPG and kerosene (the third such relief) as oil firms warned of New Year gasoline hikes up to ₱1.50 per liter and diesel up to ₱0.50. DTI was reviewing 2027 basic-goods price requests, and Bureau of the Treasury data put November’s national government budget deficit at ₱198 billion, up 25.68%. Why it matters: Cooking-fuel relief meet…
+- **World Bank approves $1.85 billion in loans for Philippine jobs and disaster readiness** (December 26, 2026)
+  The World Bank Group approved $1.85 billion (about ₱118.4 billion) in loans for Philippine job creation, reforms, and disaster preparedness. The $250-million Boosting Employability in Strategic Technical and Vocational Education and Training Sectors (BEST) tech-voc loan was approved December 18; separate $1-billion and $600-million packages followed on December 22. Why it matters: Fresh multilater…
+
+### Natural Disasters
+- **Mt. Kanlaon raised to Alert Level 3; 218 volcanic quakes force 957 residents into Christmas evacuations** (December 25, 2026)
+  Following last week’s eruption, PHIVOLCS raised Mt. Kanlaon to Alert Level 3 on December 23 and logged 218 volcanic earthquakes in a 24-hour monitoring period by December 25. Forced evacuations across Negros Occidental’s six-kilometer danger zone sent 297 families (957 people) in La Castellana, La Carlota, and Bago into evacuation centers over Christmas, while an earthquake-induced landslide damag…
+
+### OFW/Diaspora
+- **Filipino seafarer killed in Saudi Arabia Jazan Port strike; DMW assists family** (December 21, 2026)
+  Days after 301 Filipinos were repatriated from Saudi Arabia amid Houthi attacks, OWWA confirmed December 21 that a Filipino seafarer aboard the oil tanker M/T Elka Cosmos died after an unidentified projectile struck the vessel’s manifold area during discharging operations at Jazan Port on December 20. The DMW is assisting the seafarer’s family in Manila with repatriation of remains, OWWA and shipo…
+- **Filipinos allegedly forced into Russian combat appeal to return home; Ukraine unit reports Filipino trainees** (December 25, 2026)
+  Continuing the foreign military recruitment crisis tracked in recent editions, Filipinos allegedly recruited to work in Russia appealed December 25 for Philippine government help to return home, saying they were subjected to military training and deployed to the front lines. Separately, Ukraine’s Asian Volunteer Corps posted on December 20 (reported December 22) that Filipino volunteers are also t…
+
