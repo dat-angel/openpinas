@@ -2,7 +2,7 @@
   "generated_date": "2027-01-02",
   "generated_date_note": "Latest last_updated/lastUpdated date among scanned JSON files. Not a build timestamp.",
   "counting_rule": "Every external http(s) URL occurrence is counted. A URL repeated across files or within a file counts each time. Relative paths and OpenPinas/GitHub self-links are excluded.",
-  "total_links": 2613,
+  "total_links": 2615,
   "outlet_count": 170,
   "files_scanned": [
     "philippines-2026-timeline.json",
@@ -134,7 +134,7 @@
     },
     {
       "name": "Other",
-      "count": 465
+      "count": 467
     }
   ],
   "outlets": [
@@ -332,6 +332,10 @@
     },
     {
       "name": "jurist.org",
+      "count": 3
+    },
+    {
+      "name": "khaleejtimes.com",
       "count": 3
     },
     {
@@ -704,10 +708,6 @@
     },
     {
       "name": "kayafounders.com",
-      "count": 1
-    },
-    {
-      "name": "khaleejtimes.com",
       "count": 1
     },
     {
