@@ -78,27 +78,33 @@ Version 4.0, last updated 2026-12-12. 148 key members tracked in the published g
 - **Zamora Dynasty (San Juan)** (`ZAMORA_SAN_JUAN`): 2 named members
 - **Zayco Dynasty (Negros Occidental)** (`ZAYCO_NEGROS`): 1 named members
 
-## Latest weekly review (December 20 – December 26, 2026)
+## Latest weekly review (December 27, 2026 – January 2, 2027)
 
 ### Political
-- **Congress ratifies ₱7.2-trillion 2027 national budget; brief reenacted budget likely** (December 23, 2026)
-  After last week’s bicam win, the House and Senate ratified the ₱7.2-trillion 2027 budget on December 23 over People’s Budget Coalition protests over ₱183 billion in aid and “soft pork,” including ₱4.9 billion for Rep. Sandro Marcos’s district engineering office. Executive Secretary Ralph Recto said President Marcos may sign by year-end or January 4, leaving a possible three- to four-day reenacted …
-- **Congress confirms Tito Sotto as 16th vice president after Sara Duterte ouster** (December 24, 2026)
-  After Sara Duterte’s December 17 conviction, President Marcos nominated Senate President Pro Tempore Vicente “Tito” Sotto III on December 21; Congress confirmed him on December 23 and Senior Associate Justice Marvic Leonen swore him in on December 24 as the 16th vice president through June 30, 2028. Sotto said he would act as an “all-around troubleshooter,” not as a fixed Cabinet secretary. Why it…
-
-### Economic
-- **Marcos halts LPG and kerosene excise taxes as fuel hikes loom and November deficit widens to ₱198B** (December 24, 2026)
-  On December 24 President Marcos suspended excise taxes on select LPG and kerosene (the third such relief) as oil firms warned of New Year gasoline hikes up to ₱1.50 per liter and diesel up to ₱0.50. DTI was reviewing 2027 basic-goods price requests, and Bureau of the Treasury data put November’s national government budget deficit at ₱198 billion, up 25.68%. Why it matters: Cooking-fuel relief meet…
-- **World Bank approves $1.85 billion in loans for Philippine jobs and disaster readiness** (December 26, 2026)
-  The World Bank Group approved $1.85 billion (about ₱118.4 billion) in loans for Philippine job creation, reforms, and disaster preparedness. The $250-million Boosting Employability in Strategic Technical and Vocational Education and Training Sectors (BEST) tech-voc loan was approved December 18; separate $1-billion and $600-million packages followed on December 22. Why it matters: Fresh multilater…
-
-### Natural Disasters
-- **Mt. Kanlaon raised to Alert Level 3; 218 volcanic quakes force 957 residents into Christmas evacuations** (December 25, 2026)
-  Following last week’s eruption, PHIVOLCS raised Mt. Kanlaon to Alert Level 3 on December 23 and logged 218 volcanic earthquakes in a 24-hour monitoring period by December 25. Forced evacuations across Negros Occidental’s six-kilometer danger zone sent 297 families (957 people) in La Castellana, La Carlota, and Bago into evacuation centers over Christmas, while an earthquake-induced landslide damag…
+- **2027 opens on reenacted 2026 budget as Marcos reviews ₱7.2-trillion 2027 bill; watchdogs urge veto of about ₱257.3 billion in alleged insertions** (January 1, 2027)
+  After Congress ratified the ₱7.2-trillion 2027 budget on December 23, Malacañang received the enrolled bill on December 28 and began review as 2027 started on a reenacted 2026 budget. Executive Secretary Ralph Recto had said signing could wait until January 4, while budget watchdogs asked President Marcos to veto at least about ₱257.3 billion in alleged insertions and pork-style aid lines. Why it …
 
 ### OFW/Diaspora
-- **Filipino seafarer killed in Saudi Arabia Jazan Port strike; DMW assists family** (December 21, 2026)
-  Days after 301 Filipinos were repatriated from Saudi Arabia amid Houthi attacks, OWWA confirmed December 21 that a Filipino seafarer aboard the oil tanker M/T Elka Cosmos died after an unidentified projectile struck the vessel’s manifold area during discharging operations at Jazan Port on December 20. The DMW is assisting the seafarer’s family in Manila with repatriation of remains, OWWA and shipo…
-- **Filipinos allegedly forced into Russian combat appeal to return home; Ukraine unit reports Filipino trainees** (December 25, 2026)
-  Continuing the foreign military recruitment crisis tracked in recent editions, Filipinos allegedly recruited to work in Russia appealed December 25 for Philippine government help to return home, saying they were subjected to military training and deployed to the front lines. Separately, Ukraine’s Asian Volunteer Corps posted on December 20 (reported December 22) that Filipino volunteers are also t…
+- **Renewed US-Israeli strikes on Iran: Philippine Embassy in Israel suspends consular services; PAL and Cebu Pacific cancel Middle East flights** (January 2, 2027)
+  After regional tensions escalated into renewed US-Israeli strikes on Iran, the Philippine Embassy in Israel suspended consular operations on January 2 and said the mission would stay closed through January 4 while urging Filipinos to shelter in place. Philippine Airlines and Cebu Pacific canceled Middle East flights, disrupting travel for OFWs and holiday returnees. Why it matters: Another Middle …
+
+### Economic
+- **Peso sets record intraday low of ₱64.485 on Dec 29 and ends 2026 at ₱64.28 after 36 record-low closes** (December 29, 2026)
+  The peso touched a record intraday low of ₱64.485 per US dollar on December 29 before closing at ₱64.28, capping a year with 36 record-low finishes. Bangko Sentral Governor Eli Remolona has attributed much of the slide to a stronger US dollar and oil-linked shocks that also fed fuel price hikes through 2026. Why it matters: A weaker peso raises import costs and squeezes households even when remitt…
+
+### Natural Disasters
+- **NDRRMC: El Niño affected 1,281,416 people as 146 areas declare calamity; DA reports ₱11.15 billion in agricultural losses as of Dec 28** (December 30, 2026)
+  NDRRMC reported on December 30 that El Niño had affected 1,281,416 people in 146 cities and municipalities under a state of calamity, with estimated agricultural damage and losses of ₱11.075 billion in its tally. Separately, the Department of Agriculture placed agricultural losses at ₱11.15 billion as of December 28, hitting rice and corn farms across multiple regions. Why it matters: Dry-spell cr…
+
+### Economic
+- **Agriculture department raises tariff on imported milled rice from 15% to 20% under Department Order 36** (January 1, 2027)
+  On January 1 the Department of Agriculture raised the Most Favored Nation tariff on imported milled rice from 15% to 20% under Department Order 36, citing weak farm incomes and seeking to shield local producers. Officials said the hike may remain in place for up to four years while authorities monitor supply and prices. Why it matters: Higher rice tariffs aim to support farmers but can feed into s…
+
+### OFW/Diaspora
+- **349 Filipino workers and family members repatriated from Saudi Arabia on government-chartered flight** (December 29, 2026)
+  On December 29, 349 Filipino workers and dependents arrived from Saudi Arabia aboard a Department of Migrant Workers–chartered flight to Manila. OWWA provided post-arrival meals, temporary lodging, and transport assistance under the government’s overseas distress response push. Why it matters: Mass charter arrivals show Manila is still moving workers out of the Gulf as Middle East security risks p…
+
+### International Relations
+- **Philippine government urges restraint after US strikes on Havana; DMW says about 200 Filipino workers at Guantánamo Bay are safe** (December 29, 2026)
+  Following US strikes on Cuba, the Philippines called for restraint and dialogue on December 29 while monitoring regional fallout. The Department of Migrant Workers later said about 200 Filipino workers at Guantánamo Bay remained safe as Manila tracked developments affecting overseas nationals. Why it matters: Havana tensions add another flashpoint where Manila must account for Filipino workers on …
 

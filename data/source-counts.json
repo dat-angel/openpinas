@@ -1,8 +1,8 @@
 {
-  "generated_date": "2026-12-26",
+  "generated_date": "2027-01-02",
   "generated_date_note": "Latest last_updated/lastUpdated date among scanned JSON files. Not a build timestamp.",
   "counting_rule": "Every external http(s) URL occurrence is counted. A URL repeated across files or within a file counts each time. Relative paths and OpenPinas/GitHub self-links are excluded.",
-  "total_links": 2575,
+  "total_links": 2613,
   "outlet_count": 170,
   "files_scanned": [
     "philippines-2026-timeline.json",
@@ -68,16 +68,17 @@
     "weekly-reviews/data/2026-12-05.json",
     "weekly-reviews/data/2026-12-12.json",
     "weekly-reviews/data/2026-12-19.json",
-    "weekly-reviews/data/2026-12-26.json"
+    "weekly-reviews/data/2026-12-26.json",
+    "weekly-reviews/data/2027-01-02.json"
   ],
   "chart": [
     {
       "name": "GMA",
-      "count": 486
+      "count": 502
     },
     {
       "name": "Philstar",
-      "count": 350
+      "count": 362
     },
     {
       "name": "Rappler",
@@ -101,19 +102,19 @@
     },
     {
       "name": "BusinessWorld",
-      "count": 84
+      "count": 90
     },
     {
       "name": "Manila Bulletin",
       "count": 71
     },
     {
-      "name": "AP",
-      "count": 45
+      "name": "Tribune",
+      "count": 46
     },
     {
-      "name": "Tribune",
-      "count": 44
+      "name": "AP",
+      "count": 45
     },
     {
       "name": "Manila Times",
@@ -133,17 +134,17 @@
     },
     {
       "name": "Other",
-      "count": 463
+      "count": 465
     }
   ],
   "outlets": [
     {
       "name": "GMA",
-      "count": 486
+      "count": 502
     },
     {
       "name": "Philstar",
-      "count": 350
+      "count": 362
     },
     {
       "name": "Rappler",
@@ -167,19 +168,19 @@
     },
     {
       "name": "BusinessWorld",
-      "count": 84
+      "count": 90
     },
     {
       "name": "Manila Bulletin",
       "count": 71
     },
     {
-      "name": "AP",
-      "count": 45
+      "name": "Tribune",
+      "count": 46
     },
     {
-      "name": "Tribune",
-      "count": 44
+      "name": "AP",
+      "count": 45
     },
     {
       "name": "Manila Times",
@@ -319,6 +320,10 @@
     },
     {
       "name": "co.jp",
+      "count": 3
+    },
+    {
+      "name": "da.gov.ph",
       "count": 3
     },
     {
@@ -615,10 +620,6 @@
     },
     {
       "name": "csmonitor.com",
-      "count": 1
-    },
-    {
-      "name": "da.gov.ph",
       "count": 1
     },
     {

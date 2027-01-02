@@ -253,7 +253,9 @@ function yearForDateQuery(eventDate) {
   const yearHint = params.get("year");
   if (yearHint === "2025" || yearHint === "2026") return yearHint;
   if (!/^\d{4}-\d{2}-\d{2}$/.test(eventDate || "")) return currentYear;
-  return eventDate.startsWith("2025-12-") ? "2026" : eventDate.slice(0, 4);
+  if (eventDate.startsWith("2025-12-")) return "2026";
+  if (eventDate.startsWith("2027-")) return "2026";
+  return eventDate.slice(0, 4);
 }
 
 const bootParams = new URLSearchParams(window.location.search);
